@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Повторение § 7 и § 8, пунктов 1–3: сословия, крестьянские повинности, сеньоры и вассалы, раскол Церкви, духовенство и власть папы. По учебнику Мединского и Чубарьяна, 2025.">
+<title>Сеньоры, вассалы и Церковь · 6 класс</title>
+<style>
+:root{--paper:#f8f7f1;--ink:#192d29;--muted:#4d625a;--line:#d6ddd2;--white:#fffefa;--mint:#e8f2e8;--green:#24493a;--lime:#d9ec90;--accent:#6443a6;--warm:#fbece3;--radius:24px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,dl{margin:0}
+a{color:inherit;text-underline-offset:3px}
+button,input,summary{font:inherit}
+button,summary{cursor:pointer}
+button{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+[hidden]{display:none!important}
+.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px}
+.home{display:inline-flex;align-items:center;gap:9px;font-weight:750;text-decoration:none;white-space:nowrap}
+.home-mark{display:inline-grid;place-items:center;width:33px;height:33px;border-radius:10px;background:var(--lime);color:var(--green)}
+nav{display:flex;flex-wrap:wrap;gap:10px 24px;font-size:.88rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{padding:46px 0 42px}
+.eyebrow{font-size:.84rem;font-weight:760;letter-spacing:.045em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+h1{font-size:clamp(2.2rem,5.4vw,4.3rem);line-height:1.04;letter-spacing:-.06em;font-weight:850;max-width:900px;text-wrap:balance}
+.hero .intro{max-width:760px;margin-top:22px;font-size:clamp(1.05rem,2.4vw,1.22rem);color:var(--muted)}
+.scope{margin-top:22px;padding-left:14px;border-left:3px solid #9bb756;max-width:810px;font-size:.95rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.action,.pill{min-height:44px;padding:8px 17px;border-radius:999px;border:1px solid var(--green);font-weight:730;font-size:.94rem;text-decoration:none;background:var(--white)}
+.action.primary{background:var(--green);color:white}
+.action:hover,.pill:hover{box-shadow:0 0 0 1px var(--green)}
+.lesson{padding-bottom:50px;scroll-margin-top:22px}
+.lesson-head{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}
+.step{font-size:.8rem;color:var(--green);font-weight:800;background:var(--lime);border-radius:999px;padding:3px 9px;white-space:nowrap}
+h2{font-size:clamp(1.45rem,3vw,2.2rem);line-height:1.16;letter-spacing:-.04em;font-weight:800;text-wrap:balance}
+h3{font-size:1.08rem;line-height:1.35;letter-spacing:-.015em}
+.source-label{font-size:.8rem;color:var(--muted);margin-bottom:18px}
+.lead{max-width:820px;color:var(--muted);margin-bottom:20px}
+.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.copy p+p{margin-top:13px}
+.board{border:1px solid var(--line);border-radius:var(--radius);background:var(--white);overflow:hidden}
+.pad{padding:clamp(18px,3vw,30px)}
+.mint{background:var(--mint)}
+.estates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:22px 0;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.estate{padding:18px;background:var(--mint)}
+.estate+.estate{border-left:1px solid var(--line)}
+.estate small{display:block;color:var(--muted);margin-top:5px;font-size:.9rem}
+.estate .role{font-weight:800;font-size:1.05rem}
+.duties{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.duty{border-top:3px solid #9bb756;padding-top:10px}
+.duty p{margin-top:5px;font-size:.94rem}
+.note{border-left:3px solid #9bb756;padding:9px 14px;margin-top:18px;font-size:.94rem;background:#eff4e9}
+.example{margin-top:16px;padding:15px 18px;border:1px solid var(--line);border-radius:16px;background:var(--white)}
+.example p{margin-top:7px}
+.model{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.model-play{padding:clamp(16px,3vw,28px);background:var(--mint)}
+.model-switch{display:grid;gap:9px;margin-top:16px}
+.pill{text-align:left;border-color:var(--line);border-radius:12px}
+.pill[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:white}
+.graph{margin-top:10px}
+.graph svg{display:block;width:100%;height:auto;max-width:445px;margin-inline:auto}
+.graph text{font-family:inherit}
+.model-copy{padding:clamp(19px,3vw,30px);display:flex;flex-direction:column;justify-content:center}
+.model-copy h3{font-size:1.25rem}
+.model-copy p{margin-top:12px}
+.model-caption{font-size:.84rem;color:var(--muted);margin-top:9px}
+.obligations{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.obligations p{margin-top:5px}
+.rule{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
+.date{display:inline-block;background:var(--lime);padding:3px 11px;border-radius:8px;font-size:1.45rem;font-weight:850;line-height:1.3}
+.comparison{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:21px;font-size:.94rem;background:var(--white)}
+.comparison th,.comparison td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.comparison thead th{background:var(--mint)}
+.comparison th:first-child{width:28%}
+.comparison tbody th{font-weight:700}
+.extra{margin-top:16px;border:1px solid var(--line);border-radius:16px;background:var(--white)}
+.extra summary{padding:13px 17px;font-weight:750}
+.extra-content{padding:0 17px 17px}
+.extra-content p+p{margin-top:10px}
+.church-ladder{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
+.church-ladder li{padding:9px 13px;border-left:3px solid #9bb756;background:var(--white);font-size:.94rem}
+.church-ladder li:first-child{background:var(--green);color:white;font-weight:750}
+.church-ladder li small{display:block;font-size:.84rem;color:var(--muted)}
+.church-ladder li:first-child small{color:#e8f2e8}
+.terms{display:grid;gap:11px;margin-top:18px}
+.terms>div{border-top:1px solid var(--line);padding-top:10px}
+.terms dt{font-weight:760}
+.terms dd{margin:4px 0 0;color:var(--muted)}
+.reasons{margin:0;padding-left:22px}
+.reasons li{padding-left:4px}
+.reasons li+li{margin-top:13px}
+.quiz{border-radius:var(--radius);background:#e7efe2;padding:clamp(18px,4vw,36px);border:1px solid #c9d9c7}
+.quiz-top{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:13px}
+.quiz-meta{color:var(--muted);font-size:.88rem;font-weight:740}
+.progress-track{width:140px;height:6px;border-radius:999px;background:#c9d9c7;overflow:hidden}
+.progress-fill{height:100%;background:var(--green);width:0}
+.quiz h3{font-size:clamp(1.14rem,2.5vw,1.45rem);max-width:850px;line-height:1.4}
+.options{display:grid;gap:9px;margin:20px 0 14px}
+.option{display:flex;align-items:flex-start;gap:12px;min-height:50px;border:1px solid var(--line);border-radius:12px;padding:12px 15px;text-align:left;background:var(--white)}
+.option:hover{border-color:var(--green)}
+.option-letter{flex:0 0 25px;font-weight:800;color:var(--muted)}
+.option[data-result="right"]{color:white;background:var(--green);border-color:var(--green)}
+.option[data-result="right"] .option-letter{color:white}
+.option[data-result="wrong"]{border-color:#ad4325;background:var(--warm)}
+.option:disabled{cursor:default;opacity:1}
+.feedback{min-height:1.6em;font-weight:650}
+.feedback[data-result="wrong"]{color:#78351f}
+.next{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--green);border-radius:999px;padding:9px 18px;min-height:44px;font-weight:750;background:var(--green);color:white;margin-top:15px}
+.next:disabled{border-color:#bacbbb;background:#d8e5d6;color:var(--muted);cursor:default}
+.result-score{font-size:clamp(1.7rem,4vw,2.8rem);font-weight:850;line-height:1.2;letter-spacing:-.04em;margin-bottom:12px}
+.review-links{padding-left:21px;margin:15px 0 0}
+.review-links li+li{margin-top:7px}
+.recall{margin-top:25px}
+.recall .extra{margin-top:10px}
+footer{border-top:1px solid var(--line);padding:23px 0 30px;font-size:.84rem;color:var(--muted)}
+footer p+p{margin-top:10px}
+.print-only{display:none}
+@media(max-width:720px){
+.wrap{width:calc(100% - 32px)}
+.top .wrap{align-items:flex-start;padding-block:14px}
+nav{justify-content:flex-end;gap:7px 12px;font-size:.8rem}
+.hero{padding:34px 0}
+.hero .intro{margin-top:18px}
+.columns,.model,.obligations{grid-template-columns:1fr}
+.columns{gap:20px}
+.estates{grid-template-columns:1fr;margin-block:18px}
+.estate{padding:13px 17px}
+.estate+.estate{border-left:0;border-top:1px solid var(--line)}
+.estate small{margin-top:2px}
+.lesson{padding-bottom:38px}
+.lesson-head{align-items:flex-start;gap:9px}
+.step{margin-top:3px}
+.comparison th,.comparison td{padding:10px 8px}
+.comparison{font-size:.86rem}
+}
+@media(max-width:420px){.top .wrap{flex-direction:column;gap:10px}nav{justify-content:flex-start}.duties{grid-template-columns:1fr;gap:16px}.obligations{gap:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media print{
+@page{size:A4;margin:14mm}
+body{background:white;color:#111;font-size:10.5pt;line-height:1.4}
+.wrap{width:100%}
+.top,nav,.hero-actions,.model-switch,.quiz,.no-print{display:none!important}
+h1{font-size:25pt;line-height:1.1;letter-spacing:-.03em}
+h2{font-size:16pt}h3{font-size:12pt}
+.hero{padding:0 0 18px}.hero .intro{font-size:11pt;margin-top:10px}
+.eyebrow{margin-bottom:9px}.scope{margin-top:12px}
+.lesson{padding-bottom:22px;break-inside:auto}
+.lesson-head{break-after:avoid}.source-label{margin-bottom:9px}
+.columns,.model{grid-template-columns:1fr 1fr;gap:14px}
+.pad,.model-play,.model-copy{padding:14px}
+.graph svg{max-width:300px}
+.estates{grid-template-columns:repeat(3,1fr)}
+.estate+.estate{border-top:0;border-left:1px solid var(--line)}
+.estate{padding:10px}
+.board,.example,.extra,.duties,.comparison tr,.church-ladder li{break-inside:avoid}
+.extra-content{display:block!important}
+.extra>summary{list-style:none}
+.extra-content p{margin:6px 0}
+.print-only{display:block}
+.print-test{break-before:page}
+.print-test ol{padding-left:23px}
+.print-test li{margin-bottom:15px;break-inside:avoid}
+.print-test p{margin-top:5px}
+.print-key{break-before:page}
+footer{padding-top:14px}
+footer a{text-decoration:none}
+}
+</style>
+</head>
+<body id="top">
+<header class="top">
+<div class="wrap">
+<a class="home" href="../../"><span class="home-mark" aria-hidden="true">К</span>Школа</a>
+<nav aria-label="Разделы урока"><a href="#society">Конспект</a><a href="#vassals">Схема</a><a href="#quiz">Проверка</a></nav>
+</div>
+</header>
+<main class="wrap">
+<section class="hero" aria-labelledby="page-title">
+<p class="eyebrow">История · 6 класс · 18 минут</p>
+<h1 id="page-title">Сеньоры, вассалы<br>и Церковь</h1>
+<p class="intro">Повтори, как были связаны землевладельцы, крестьяне и духовенство. На схеме разберись, кому служил вассал, затем проверь себя на семи заданиях.</p>
+<p class="scope"><strong>Задание: § 7 и § 8, пункты 1–3 каждого параграфа.</strong><br>Учебник В. Р. Мединского и А. О. Чубарьяна, 2025, 3-е обновлённое издание. Страницы 74–79 и 84–88.</p>
+<div class="hero-actions no-print"><a class="action primary" href="#society">Начать повторение</a><a class="action" href="#quiz">Перейти к проверке</a><button type="button" class="action" id="print-button">Распечатать</button></div>
+</section>
+
+<section class="lesson" id="society" aria-labelledby="society-title">
+<div class="lesson-head"><span class="step">01</span><h2 id="society-title">Почему крестьяне зависели от сеньора?</h2></div>
+<p class="source-label">§ 7, пункты 1–2 · с. 74–77</p>
+<p class="lead">Земля кормила людей. Особенно ценились владения, на которых уже работали крестьяне. Вооружённые землевладельцы могли защищать население от нападений.</p>
+<div class="columns copy">
+<div><p>Во время войн свободные земледельцы искали сильного покровителя. За его защиту приходилось отдавать землю и терять свободу. Бывали и прямые захваты земли знатью.</p><p>Конный воин нуждался в дорогом оружии и коне. Содержать его помогал труд зависимых крестьян. К XI веку военное дело стало отдельным занятием.</p></div>
+<div><p><strong>Сословие</strong> объединяло людей с определёнными правами и обязанностями, обычно передававшимися по наследству. Церковь объясняла устройство общества через три сословия. Их положение было неравным, но каждое считалось необходимым.</p></div>
+</div>
+<div class="estates" aria-label="Три сословия средневекового общества">
+<div class="estate"><span class="role">Молящиеся</span><small>Духовенство: молитва и забота о спасении души.</small></div>
+<div class="estate"><span class="role">Воюющие</span><small>Военная знать и рыцари: вооружённая защита.</small></div>
+<div class="estate"><span class="role">Работающие</span><small>Прежде всего крестьяне: пища и другие необходимые вещи.</small></div>
+</div>
+<div class="board pad">
+<h3>Как было устроено поместье</h3>
+<p>Во владениях сеньора выделяли господскую землю и крестьянские наделы. Крестьянин пользовался наделом и выполнял <strong>повинности</strong>, то есть обязанности перед господином.</p>
+<div class="duties">
+<div class="duty"><h3>Барщина: работа</h3><p>Крестьянин трудится на земле сеньора. Урожай с этого поля получает господин.</p></div>
+<div class="duty"><h3>Оброк: продукты или деньги</h3><p>Крестьянин передаёт сеньору часть продуктов своего хозяйства или платит деньгами.</p></div>
+</div>
+<p class="note">Зависимость была разной. Лично зависимый крестьянин нёс обязанности и за землю, и за себя; иногда даже брак требовал разрешения сеньора.</p>
+</div>
+<div class="example"><h3>Разобранный пример</h3><p>Крестьянин два дня пахал господское поле, а осенью принёс сеньору зерно со своего надела. Работа на господском поле относится к <strong>барщине</strong>. Переданное зерно относится к <strong>оброку</strong>. Два дня здесь условны: повинности различались.</p></div>
+<p class="note"><strong>Натуральное хозяйство:</strong> большую часть нужных вещей производят для собственного потребления. Редкие покупки сохраняются, например покупка соли или железа.</p>
+</section>
+
+<section class="lesson" id="vassals" aria-labelledby="vassals-title">
+<div class="lesson-head"><span class="step">02</span><h2 id="vassals-title">Кому должен служить вассал?</h2></div>
+<p class="source-label">§ 7, пункт 3 · с. 77–79</p>
+<p class="lead">Король передавал приближённым <strong>феоды</strong>, земельные владения за службу. Получатели могли выделять часть земли своим воинам. Так возникала феодальная лестница.</p>
+<div class="board model">
+<div class="model-play">
+<h3>Пример отношений во Франции</h3>
+<p class="model-caption" id="model-instruction">Измени, от кого рыцарь получил землю. Посмотри, как изменятся его обязанности.</p>
+<div class="model-switch" role="group" aria-label="От кого рыцарь получил феод">
+<button type="button" class="pill model-choice" data-mode="one" aria-pressed="true">Феод только от графа</button>
+<button type="button" class="pill model-choice" data-mode="two" aria-pressed="false">Ещё один феод от короля</button>
+</div>
+<figure class="graph" aria-describedby="model-instruction">
+<svg viewBox="0 0 420 340" role="img" aria-labelledby="ladder-title ladder-desc">
+<title id="ladder-title">Кто передаёт феод и кому служат</title>
+<desc id="ladder-desc">Король передаёт феод графу, граф передаёт часть земли рыцарю. Граф служит королю, а рыцарь графу.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#24493a"/></marker><marker id="arrow-extra" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#6443a6"/></marker></defs>
+<g fill="none" stroke="#24493a" stroke-width="2.4">
+<path d="M95 77V135" marker-end="url(#arrow)"/><path d="M95 193V251" marker-end="url(#arrow)"/>
+</g>
+<g fill="#4d625a" font-size="15"><text x="109" y="106">феод за службу</text><text x="109" y="222">феод за службу</text></g>
+<g id="extra-link" hidden>
+<path d="M267 49H366V280H268" fill="none" stroke="#6443a6" stroke-width="3" marker-end="url(#arrow-extra)"/>
+<rect x="292" y="125" width="116" height="73" rx="12" fill="#eee8fa"/>
+<text x="350" y="153" text-anchor="middle" fill="#51338b" font-size="15" font-weight="750">Ещё один</text><text x="350" y="177" text-anchor="middle" fill="#51338b" font-size="15" font-weight="750">феод</text>
+</g>
+<rect x="34" y="20" width="234" height="57" rx="13" fill="#24493a"/>
+<text x="151" y="56" text-anchor="middle" fill="white" font-size="22" font-weight="800">Король</text>
+<rect x="34" y="136" width="234" height="57" rx="13" fill="#fffefa" stroke="#9bb756" stroke-width="2"/>
+<text x="151" y="172" text-anchor="middle" fill="#192d29" font-size="22" font-weight="800">Граф</text>
+<rect x="34" y="252" width="234" height="57" rx="13" fill="#fffefa" stroke="#9bb756" stroke-width="2"/>
+<text x="151" y="288" text-anchor="middle" fill="#192d29" font-size="22" font-weight="800">Рыцарь</text>
+</svg>
+<figcaption class="model-caption">Стрелка показывает передачу земли. Получивший феод несёт службу тому, кто его предоставил.</figcaption>
+</figure>
+</div>
+<div class="model-copy" aria-live="polite" aria-atomic="true">
+<h3 id="model-title">Граф одновременно сеньор и вассал</h3>
+<p id="model-answer">Для короля граф является вассалом, потому что получил от него феод. Для рыцаря тот же граф является сеньором, потому что передал ему землю.</p>
+<p id="model-rule" class="note">Во Франции рыцарь из этого примера обязан служить графу. Само положение короля наверху лестницы не делает его прямым сеньором этого рыцаря.</p>
+</div>
+</div>
+<div class="obligations">
+<div><h3>Обязанности вассала</h3><p>Военная служба, помощь советом и, при необходимости, деньгами. Например, участие в выкупе сеньора из плена. В учебнике обычный срок военной службы составляет 40 дней в году.</p></div>
+<div><h3>Обязанности сеньора</h3><p>Защищать своего вассала и не отнимать феод без серьёзной причины. Спор мог рассматривать суд других вассалов того же сеньора.</p></div>
+</div>
+<p class="note"><strong>Феодализм:</strong> общественный порядок, при котором владение землёй связывалось со службой и повинностями.</p>
+<p class="rule"><strong>Французское правило:</strong> «Вассал моего вассала — не мой вассал». Порядок различался по странам: в Англии и Германии связь феодалов с королём была иной.</p>
+<p class="note"><strong>Крестьяне оставались за пределами феодальной лестницы.</strong> Они выполняли крестьянские повинности, а не вассальную военную службу. Один воин мог получить феоды от нескольких сеньоров, поэтому его обязанности иногда вступали в противоречие.</p>
+</section>
+
+<section class="lesson" id="schism" aria-labelledby="schism-title">
+<div class="lesson-head"><span class="step">03</span><h2 id="schism-title">Почему христианская Церковь разделилась?</h2></div>
+<p class="source-label">§ 8, пункт 1 · с. 84–86</p>
+<div class="columns copy">
+<div><p>На Западе главным церковным центром был <strong>Рим</strong>, на Востоке важнейшим центром был <strong>Константинополь</strong>. Папа стремился распространить свою власть на всех христиан. Восточные патриархи с этим не соглашались.</p><p>С начала X века клюнийская реформа укрепляла дисциплину западного духовенства. Её сторонники опирались на авторитет папы.</p></div>
+<div><p><span class="date">1054 год</span></p><p>С этой датой связывают раскол на западную, католическую, и восточную, православную, Церкви. Представитель папы и константинопольский патриарх объявили взаимное отлучение. Разделение закреплялось постепенно.</p><p><strong>Причина:</strong> спор о верховной власти папы. <strong>Повод:</strong> разногласия в вероучении и обрядах.</p></div>
+</div>
+<table class="comparison">
+<caption class="source-label">Сравнение по схеме учебника на с. 85: Средние века</caption>
+<thead><tr><th scope="col">Что сравниваем</th><th scope="col">Западная Церковь</th><th scope="col">Восточная Церковь</th></tr></thead>
+<tbody>
+<tr><th scope="row">Название</th><td>Католическая</td><td>Православная</td></tr>
+<tr><th scope="row">Высший авторитет</th><td>Папа римский</td><td>Вселенский собор</td></tr>
+<tr><th scope="row">Богослужение</th><td>На латыни</td><td>На языках разных народов</td></tr>
+<tr><th scope="row">Запрет на семью</th><td>Для священников и монахов</td><td>Для монахов</td></tr>
+</tbody>
+</table>
+<details class="extra"><summary>Ещё два различия из схемы учебника</summary><div class="extra-content"><p><strong>Учение о Святом Духе:</strong> в католическом учении Он исходит от Отца и Сына, в православном от Отца.</p><p><strong>Причащение в описанной средневековой практике:</strong> на Западе духовенство принимало хлеб и вино, миряне только хлеб; на Востоке и духовенство, и миряне принимали хлеб и вино.</p><p>Миряне принадлежат к верующим, но не входят в духовенство. Различия в таблице относятся к историческому сравнению из учебника.</p></div></details>
+</section>
+
+<section class="lesson" id="clergy" aria-labelledby="clergy-title">
+<div class="lesson-head"><span class="step">04</span><h2 id="clergy-title">Как было устроено духовенство?</h2></div>
+<p class="source-label">§ 8, пункт 2 · с. 86–88</p>
+<div class="columns">
+<div class="copy">
+<p><strong>Духовенство, или клир,</strong> составляло сословие молящихся. Католические священнослужители давали обещание посвятить жизнь служению Богу и не создавать семью.</p>
+<div class="duties">
+<div class="duty"><h3>Белое духовенство</h3><p>Священники, служившие среди обычных людей, в церковных приходах.</p></div>
+<div class="duty"><h3>Чёрное духовенство</h3><p>Монахи. Общину монастыря возглавлял аббат.</p></div>
+</div>
+<dl class="terms">
+<div><dt>Монашеский орден</dt><dd>Объединение монашеских общин с общими правилами.</dd></div>
+<div><dt>Церковная десятина</dt><dd>Специальный налог для содержания Церкви и духовенства.</dd></div>
+</dl>
+<p class="note">Духовенство имело привилегии: не платило налоги, не несло военной службы и подчинялось церковному суду.</p>
+</div>
+<div class="board pad mint">
+<h3>Иерархия: порядок подчинения</h3>
+<ol class="church-ladder" aria-label="Церковная иерархия по схеме учебника">
+<li>Папа римский<small>Глава католической Церкви, избираемый пожизненно.</small></li>
+<li>Кардиналы<small>Ближайшие к папе высшие церковные деятели.</small></li>
+<li>Архиепископы и епископы<small>Управляли церковными областями.</small></li>
+<li>Священники<small>Проводили службы и церковные таинства.</small></li>
+<li>Дьяконы<small>Помогали священникам.</small></li>
+</ol>
+<p class="model-caption">Порядок ступеней воспроизводит учебную схему на с. 87. Распоряжения папы назывались буллами.</p>
+</div>
+</div>
+</section>
+
+<section class="lesson" id="pope" aria-labelledby="pope-title">
+<div class="lesson-head"><span class="step">05</span><h2 id="pope-title">Почему папа влиял даже на королей?</h2></div>
+<p class="source-label">§ 8, пункт 3 · с. 88</p>
+<div class="columns">
+<div class="board pad mint">
+<ol class="reasons">
+<li><strong>Раздробленность.</strong> Светские правители соперничали, а Церковь объединяла католические страны.</li>
+<li><strong>Отлучение.</strong> Человека исключали из церковной общины. Отлучённый сеньор мог потерять верность вассалов: они освобождались от своей клятвы.</li>
+<li><strong>Богатство.</strong> Церковь получала пожертвования и десятину. По учебнику, ей принадлежало около трети земельных владений Европы.</li>
+</ol>
+</div>
+<div class="copy">
+<p><strong>Божий мир</strong> ограничивал войны: запрещались нападения на безоружных и сражения в определённые дни. За нарушение церковных правил папа мог отлучить даже короля.</p>
+<p>Папы считали духовную власть выше светской. Нового папу выбирали кардиналы на закрытом собрании, которое называлось <strong>конклавом</strong>.</p>
+<p>Учебник связывает ещё один источник церковных доходов с XIV веком: продажу <strong>индульгенций</strong>, грамот, обещавших прощение отдельных грехов.</p>
+</div>
+</div>
+<p class="note"><strong>Связь двух параграфов:</strong> власть сеньора держалась на земле и службе вассалов. Отлучение могло ослабить эту власть, освобождая вассалов от клятвы.</p>
+</section>
+
+<section class="lesson" id="quiz" aria-labelledby="quiz-title">
+<div class="lesson-head"><span class="step">Тест</span><h2 id="quiz-title">Семь заданий для самопроверки</h2></div>
+<p class="lead no-print">Выбери один ответ. После ошибки появится подсказка, после верного ответа объяснение. В результате учитываются ответы с первой попытки.</p>
+<div class="quiz">
+<div id="quiz-play">
+<div class="quiz-top"><p class="quiz-meta" id="quiz-progress">Вопрос 1 из 7</p><div class="progress-track" role="progressbar" aria-label="Решённые задания" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0" id="quiz-progressbar"><div class="progress-fill" id="quiz-fill"></div></div></div>
+<h3 id="question" tabindex="-1"></h3>
+<div id="options" class="options" role="group" aria-labelledby="question"></div>
+<p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+<button type="button" class="next" id="quiz-next" disabled>Следующий вопрос</button>
+</div>
+<div id="quiz-done" hidden>
+<h3 id="done-title" tabindex="-1">Проверка завершена</h3>
+<p class="result-score" id="result-score"></p>
+<p id="result-copy"></p>
+<ul class="review-links" id="review-links"></ul>
+<button type="button" class="next" id="quiz-restart">Пройти ещё раз</button>
+</div>
+</div>
+<div class="recall">
+<h3>Подготовь устный ответ</h3>
+<p class="source-label">Сначала ответь своими словами, затем открой опорный план.</p>
+<details class="extra"><summary>Как земля связывала сеньора, вассала и крестьянина?</summary><div class="extra-content"><p>Земля давала пропитание и доход. Крестьянин получал надел в пользование и нёс повинности. Воин получал феод и служил своему сеньору. Сеньор обязан был защищать вассала. Передача части владений дальше создавала феодальную лестницу.</p></div></details>
+<details class="extra"><summary>Что нужно рассказать о Церкви?</summary><div class="extra-content"><p>Назови дату 1054 год и объясни спор о власти папы. Различи белое и чёрное духовенство. Перечисли ступени церковной иерархии. Объясни, как богатство и возможность отлучения усиливали влияние папы.</p></div></details>
+</div>
+</section>
+<section class="print-only print-test" id="print-test" aria-label="Задания для печати"></section>
+<section class="print-only print-key" id="print-key" aria-label="Ответы к печатным заданиям"></section>
+</main>
+<footer><div class="wrap">
+<p><strong>Источник:</strong> В. Р. Мединский, А. О. Чубарьян. «История. Всеобщая история. История Средних веков». 6 класс. Просвещение, 2025. 3-е издание, обновлённое. § 7, п. 1–3, с. 74–79; § 8, п. 1–3, с. 84–88.</p>
+<p><a href="https://my-uchebnik.ru/book/history/1/history-00000288.htm" target="_blank" rel="noopener noreferrer">Электронные страницы учебника</a> · <a href="https://pubdoc.ru/doc/345290/vseobshhaya-istoriya-6-klass" target="_blank" rel="noopener noreferrer">Текст для сверки</a></p>
+<p>Конспект изложен своими словами. Ситуации в схеме и заданиях составлены для повторения; это не цитаты и не реальные биографии.</p>
+<p class="no-print"><a href="../../">Все предметы</a> · <a href="#top">К началу урока</a></p>
+</div></footer>
+<noscript><p class="wrap">Конспект доступен без JavaScript. Для изменения схемы и интерактивного теста нужно включить JavaScript.</p></noscript>
+<script>
+(() => {
+"use strict";
+const byId = (id) => document.getElementById(id);
+const modelStates = {
+one:{
+title:"Граф одновременно сеньор и вассал",
+answer:"Для короля граф является вассалом, потому что получил от него феод. Для рыцаря тот же граф является сеньором, потому что передал ему землю.",
+rule:"Во Франции рыцарь из этого примера обязан служить графу. Само положение короля наверху лестницы не делает его прямым сеньором этого рыцаря.",
+description:"Король передаёт феод графу, граф передаёт часть земли рыцарю. Граф служит королю, а рыцарь графу."
+},
+two:{
+title:"Теперь у рыцаря два сеньора",
+answer:"Рыцарь сохранил феод от графа и получил другой феод прямо от короля. Поэтому он стал непосредственным вассалом обоих.",
+rule:"Если король и граф начнут воевать друг с другом, обязанности рыцаря столкнутся. Так несколько феодов могли осложнить вассальные отношения.",
+description:"Король передаёт феод графу, граф передаёт землю рыцарю. Дополнительно король даёт рыцарю ещё один феод. Рыцарь теперь вассал и графа, и короля."
+}
+};
+document.querySelectorAll(".model-choice").forEach((button) => {
+button.addEventListener("click", () => {
+const mode = button.dataset.mode;
+const state = modelStates[mode];
+document.querySelectorAll(".model-choice").forEach((item) => item.setAttribute("aria-pressed", String(item.dataset.mode === mode)));
+if(mode === "two"){byId("extra-link").removeAttribute("hidden");}else{byId("extra-link").setAttribute("hidden","");}
+byId("model-title").textContent = state.title;
+byId("model-answer").textContent = state.answer;
+byId("model-rule").textContent = state.rule;
+byId("ladder-desc").textContent = state.description;
+});
+});
+const questions = [
+{
+question:"Почему свободные земледельцы попадали в зависимость от сильного соседа?",
+options:["Они искали защиту от нападений, а знать также захватывала их землю.","Они становились руководителями монастырей.","Они получали феод за конную военную службу."],
+correct:0,
+hint:"Подумай, что происходило с невооружённой семьёй во время набегов и кто мог её защитить.",
+explanation:"Верно. Поиск защиты и захваты земли знатью способствовали зависимости крестьян. Получение феода за военную службу относится к вассальным отношениям.",
+section:"society",topic:"§ 7: почему возникла крестьянская зависимость"
+},
+{
+question:"Крестьянин пахал господское поле, а затем передал сеньору мешок зерна со своего надела. Как назвать эти обязанности по порядку?",
+options:["Сначала оброк, затем барщина.","Сначала барщина, затем оброк.","Обе обязанности называются церковной десятиной."],
+correct:1,
+hint:"Раздели два действия: в первом случае крестьянин работает, во втором отдаёт продукт своего труда.",
+explanation:"Верно. Работа на господском поле является барщиной, а передача зерна сеньору является оброком. Оброк мог быть и денежным.",
+section:"society",topic:"§ 7: барщина и оброк"
+},
+{
+question:"Во Франции король дал феод графу, а граф дал землю рыцарю. Рыцарь не получал феода прямо от короля. Кто непосредственный сеньор рыцаря?",
+options:["Оба: король и граф.","Только король.","Граф."],
+correct:2,
+hint:"Проследи только ту стрелку, по которой землю получил сам рыцарь.",
+explanation:"Верно. Рыцарь получил феод от графа и служит ему. Король в этой ситуации является сеньором графа. Французское правило не следует переносить на все страны.",
+section:"vassals",topic:"§ 7: феодальная лестница"
+},
+{
+question:"В деревне сами выращивают пищу и делают большинство нужных вещей, но иногда покупают соль. Это натуральное хозяйство?",
+options:["Нет: при нём запрещены любые покупки.","Да: главное, что производят прежде всего для себя.","Нет: натуральным называется только торговое хозяйство."],
+correct:1,
+hint:"Важна основная цель производства. Редкая покупка ещё не меняет весь способ хозяйствования.",
+explanation:"Верно. При натуральном хозяйстве производят главным образом для собственного потребления. Редкие покупки и обмен сохраняются.",
+section:"society",topic:"§ 7: натуральное хозяйство"
+},
+{
+question:"Как верно связать 1054 год с историей христианской Церкви?",
+options:["Восточные патриархи окончательно признали общую власть папы.","В Европе впервые появились христиане.","С этой датой связывают раскол; важнейшей причиной был спор о власти папы."],
+correct:2,
+hint:"Вспомни, какое событие привело к дальнейшему разделению восточных и западных христиан.",
+explanation:"Верно. В 1054 году произошёл конфликт с взаимным отлучением. Раскол на католическую и православную Церкви закреплялся постепенно.",
+section:"schism",topic:"§ 8: 1054 год, причина и повод раскола"
+},
+{
+question:"Как правильно различить белое и чёрное духовенство?",
+options:["Белое служило среди мирян, чёрное составляли монахи.","Белое составляли только кардиналы, чёрное только дьяконы.","Белое составляли монахи, чёрное приходские священники."],
+correct:0,
+hint:"Вспомни два образа жизни: служение в приходе и жизнь в монастырской общине.",
+explanation:"Верно. Белое духовенство служило среди обычных людей, чёрное составляли монахи. Общину монастыря возглавлял аббат.",
+section:"clergy",topic:"§ 8: белое и чёрное духовенство"
+},
+{
+question:"Почему отлучение от Церкви могло ослабить власть даже сильного сеньора?",
+options:["Его крестьяне автоматически становились рыцарями.","Его вассалы освобождались от клятвы верности.","Его земли немедленно переставали давать урожай."],
+correct:1,
+hint:"Подумай, на чьей службе и верности держалась военная сила сеньора.",
+explanation:"Верно. Сеньор мог лишиться поддержки вассалов. Возможность отлучения давала папе средство воздействия и на феодалов, и на королей.",
+section:"pope",topic:"§ 8: власть папы и отлучение"
+}
+];
+let position = 0;
+let firstTry = 0;
+let attempted = false;
+let solved = false;
+let review = new Map();
+const letters = ["А","Б","В"];
+function showQuestion(moveFocus){
+const q = questions[position];
+attempted = false;
+solved = false;
+byId("quiz-progress").textContent = "Вопрос " + (position + 1) + " из " + questions.length;
+byId("quiz-progressbar").setAttribute("aria-valuenow",String(position));
+byId("quiz-fill").style.width = (position / questions.length * 100) + "%";
+byId("question").textContent = q.question;
+byId("feedback").textContent = "";
+byId("feedback").removeAttribute("data-result");
+byId("quiz-next").disabled = true;
+byId("quiz-next").textContent = position === questions.length - 1 ? "Посмотреть результат" : "Следующий вопрос";
+byId("options").replaceChildren();
+q.options.forEach((text,index) => {
+const button = document.createElement("button");
+button.type = "button";
+button.className = "option";
+button.dataset.index = String(index);
+const letter = document.createElement("span");
+letter.className = "option-letter";
+letter.setAttribute("aria-hidden","true");
+letter.textContent = letters[index];
+const label = document.createElement("span");
+label.textContent = text;
+button.append(letter,label);
+button.addEventListener("click",() => answer(index,button));
+byId("options").append(button);
+});
+if(moveFocus) byId("question").focus();
+}
+function answer(index,button){
+if(solved) return;
+const q = questions[position];
+if(index === q.correct){
+if(!attempted) firstTry += 1;
+solved = true;
+button.dataset.result = "right";
+byId("feedback").dataset.result = "right";
+byId("feedback").textContent = q.explanation;
+byId("options").querySelectorAll("button").forEach((option) => {option.disabled = true;});
+byId("quiz-next").disabled = false;
+byId("quiz-progressbar").setAttribute("aria-valuenow",String(position + 1));
+byId("quiz-fill").style.width = ((position + 1) / questions.length * 100) + "%";
+}else{
+attempted = true;
+review.set(q.topic,q.section);
+button.dataset.result = "wrong";
+byId("feedback").dataset.result = "wrong";
+byId("feedback").textContent = "Пока неверно. " + q.hint + " Попробуй ещё раз.";
+}
+}
+function showResult(){
+byId("quiz-play").hidden = true;
+byId("quiz-done").hidden = false;
+byId("result-score").textContent = firstTry + " из " + questions.length + " с первой попытки";
+byId("result-copy").textContent = firstTry === questions.length ? "Все семь заданий решены сразу. Для устного ответа ниже есть два опорных плана." : "Все задания разобраны. Перед устным ответом повтори темы, в которых потребовалась подсказка.";
+byId("review-links").replaceChildren();
+for(const [topic,section] of review){
+const li = document.createElement("li");
+const link = document.createElement("a");
+link.href = "#" + section;
+link.textContent = topic;
+li.append(link);
+byId("review-links").append(li);
+}
+byId("done-title").focus();
+}
+byId("quiz-next").addEventListener("click",() => {
+if(!solved) return;
+if(position === questions.length - 1){showResult();return;}
+position += 1;
+showQuestion(true);
+});
+byId("quiz-restart").addEventListener("click",() => {
+position = 0;firstTry = 0;review = new Map();
+byId("quiz-play").hidden = false;
+byId("quiz-done").hidden = true;
+showQuestion(true);
+});
+function preparePrint(){
+const title = document.createElement("h2");title.textContent = "Самопроверка: § 7–8, пункты 1–3";
+const list = document.createElement("ol");
+questions.forEach((q) => {
+const li = document.createElement("li");
+const p = document.createElement("p");p.textContent = q.question;li.append(p);
+q.options.forEach((option,index) => {const row = document.createElement("p");row.textContent = letters[index] + ". " + option;li.append(row);});
+list.append(li);
+});
+byId("print-test").append(title,list);
+const keyTitle = document.createElement("h2");keyTitle.textContent = "Ответы и объяснения";
+const keyList = document.createElement("ol");
+questions.forEach((q) => {const li = document.createElement("li");li.textContent = letters[q.correct] + ". " + q.explanation;keyList.append(li);});
+byId("print-key").append(keyTitle,keyList);
+}
+let detailsBeforePrint = null;
+window.addEventListener("beforeprint",() => {
+if(detailsBeforePrint !== null) return;
+detailsBeforePrint = Array.from(document.querySelectorAll("details"),(item) => [item,item.open]);
+detailsBeforePrint.forEach(([item]) => {item.open = true;});
+});
+window.addEventListener("afterprint",() => {
+if(detailsBeforePrint === null) return;
+detailsBeforePrint.forEach(([item,wasOpen]) => {item.open = wasOpen;});
+detailsBeforePrint = null;
+});
+byId("print-button").addEventListener("click",() => window.print());
+preparePrint();
+showQuestion(false);
+})();
+</script>
+</body>
+</html>
