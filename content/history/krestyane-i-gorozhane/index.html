@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="§ 9 полностью: крестьянская община, трёхполье, ремесленники и цехи, торговля и управление городом. Конспект, схема и семь вопросов по учебнику 2025 года.">
+<title>Крестьяне и горожане · § 9 · 6 класс</title>
+<style>
+:root{--paper:#f8f7f1;--ink:#192d29;--muted:#4d625a;--line:#d6ddd2;--white:#fffefa;--mint:#e8f2e8;--green:#24493a;--lime:#d9ec90;--accent:#6443a6;--warm:#fbece3;--radius:24px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,dl{margin:0}
+a{color:inherit;text-underline-offset:3px}
+button,input,summary{font:inherit}
+button,summary{cursor:pointer}
+button{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+[hidden]{display:none!important}
+.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px}
+.home{display:inline-flex;align-items:center;gap:9px;font-weight:750;text-decoration:none;white-space:nowrap}
+.home-mark{display:inline-grid;place-items:center;width:33px;height:33px;border-radius:10px;background:var(--lime);color:var(--green)}
+nav{display:flex;flex-wrap:wrap;gap:10px 24px;font-size:.88rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{padding:46px 0 42px}
+.eyebrow{font-size:.84rem;font-weight:760;letter-spacing:.045em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+h1{font-size:clamp(2.2rem,5.4vw,4.3rem);line-height:1.04;letter-spacing:-.06em;font-weight:850;max-width:900px;text-wrap:balance}
+.hero .intro{max-width:760px;margin-top:22px;font-size:clamp(1.05rem,2.4vw,1.22rem);color:var(--muted)}
+.scope{margin-top:22px;padding-left:14px;border-left:3px solid #9bb756;max-width:810px;font-size:.95rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.action,.pill{min-height:44px;padding:8px 17px;border-radius:999px;border:1px solid var(--green);font-weight:730;font-size:.94rem;text-decoration:none;background:var(--white)}
+.action.primary{background:var(--green);color:white}
+.action:hover,.pill:hover{box-shadow:0 0 0 1px var(--green)}
+.lesson{padding-bottom:50px;scroll-margin-top:22px}
+.lesson-head{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}
+.step{font-size:.8rem;color:var(--green);font-weight:800;background:var(--lime);border-radius:999px;padding:3px 9px;white-space:nowrap}
+h2{font-size:clamp(1.45rem,3vw,2.2rem);line-height:1.16;letter-spacing:-.04em;font-weight:800;text-wrap:balance}
+h3{font-size:1.08rem;line-height:1.35;letter-spacing:-.015em}
+.source-label{font-size:.8rem;color:var(--muted);margin-bottom:18px}
+.lead{max-width:820px;color:var(--muted);margin-bottom:20px}
+.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.copy p+p{margin-top:13px}
+.board{border:1px solid var(--line);border-radius:var(--radius);background:var(--white);overflow:hidden}
+.pad{padding:clamp(18px,3vw,30px)}
+.mint{background:var(--mint)}
+.estates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:22px 0;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.estate{padding:18px;background:var(--mint)}
+.estate+.estate{border-left:1px solid var(--line)}
+.estate small{display:block;color:var(--muted);margin-top:5px;font-size:.9rem}
+.estate .role{font-weight:800;font-size:1.05rem}
+.duties{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.duty{border-top:3px solid #9bb756;padding-top:10px}
+.duty p{margin-top:5px;font-size:.94rem}
+.note{border-left:3px solid #9bb756;padding:9px 14px;margin-top:18px;font-size:.94rem;background:#eff4e9}
+.example{margin-top:16px;padding:15px 18px;border:1px solid var(--line);border-radius:16px;background:var(--white)}
+.example p{margin-top:7px}
+.model{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.model-play{padding:clamp(16px,3vw,28px);background:var(--mint)}
+.model-switch{display:grid;gap:9px;margin-top:16px}
+.pill{text-align:left;border-color:var(--line);border-radius:12px}
+.pill[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:white}
+.graph{margin-top:10px}
+.graph svg{display:block;width:100%;height:auto;max-width:445px;margin-inline:auto}
+.graph text{font-family:inherit}
+.model-copy{padding:clamp(19px,3vw,30px);display:flex;flex-direction:column;justify-content:center}
+.model-copy h3{font-size:1.25rem}
+.model-copy p{margin-top:12px}
+.model-caption{font-size:.84rem;color:var(--muted);margin-top:9px}
+.obligations{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.obligations p{margin-top:5px}
+.rule{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
+.date{display:inline-block;background:var(--lime);padding:3px 11px;border-radius:8px;font-size:1.45rem;font-weight:850;line-height:1.3}
+.comparison{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:21px;font-size:.94rem;background:var(--white)}
+.comparison th,.comparison td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.comparison thead th{background:var(--mint)}
+.comparison th:first-child{width:28%}
+.comparison tbody th{font-weight:700}
+.extra{margin-top:16px;border:1px solid var(--line);border-radius:16px;background:var(--white)}
+.extra summary{padding:13px 17px;font-weight:750}
+.extra-content{padding:0 17px 17px}
+.extra-content p+p{margin-top:10px}
+.church-ladder{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
+.church-ladder li{padding:9px 13px;border-left:3px solid #9bb756;background:var(--white);font-size:.94rem}
+.church-ladder li:first-child{background:var(--green);color:white;font-weight:750}
+.church-ladder li small{display:block;font-size:.84rem;color:var(--muted)}
+.church-ladder li:first-child small{color:#e8f2e8}
+.terms{display:grid;gap:11px;margin-top:18px}
+.terms>div{border-top:1px solid var(--line);padding-top:10px}
+.terms dt{font-weight:760}
+.terms dd{margin:4px 0 0;color:var(--muted)}
+.reasons{margin:0;padding-left:22px}
+.reasons li{padding-left:4px}
+.reasons li+li{margin-top:13px}
+.quiz{border-radius:var(--radius);background:#e7efe2;padding:clamp(18px,4vw,36px);border:1px solid #c9d9c7}
+.quiz-top{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:13px}
+.quiz-meta{color:var(--muted);font-size:.88rem;font-weight:740}
+.progress-track{width:140px;height:6px;border-radius:999px;background:#c9d9c7;overflow:hidden}
+.progress-fill{height:100%;background:var(--green);width:0}
+.quiz h3{font-size:clamp(1.14rem,2.5vw,1.45rem);max-width:850px;line-height:1.4}
+.options{display:grid;gap:9px;margin:20px 0 14px}
+.option{display:flex;align-items:flex-start;gap:12px;min-height:50px;border:1px solid var(--line);border-radius:12px;padding:12px 15px;text-align:left;background:var(--white)}
+.option:hover{border-color:var(--green)}
+.option-letter{flex:0 0 25px;font-weight:800;color:var(--muted)}
+.option[data-result="right"]{color:white;background:var(--green);border-color:var(--green)}
+.option[data-result="right"] .option-letter{color:white}
+.option[data-result="wrong"]{border-color:#ad4325;background:var(--warm)}
+.option:disabled{cursor:default;opacity:1}
+.feedback{min-height:1.6em;font-weight:650}
+.feedback[data-result="wrong"]{color:#78351f}
+.next{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--green);border-radius:999px;padding:9px 18px;min-height:44px;font-weight:750;background:var(--green);color:white;margin-top:15px}
+.next:disabled{border-color:#bacbbb;background:#d8e5d6;color:var(--muted);cursor:default}
+.result-score{font-size:clamp(1.7rem,4vw,2.8rem);font-weight:850;line-height:1.2;letter-spacing:-.04em;margin-bottom:12px}
+.review-links{padding-left:21px;margin:15px 0 0}
+.review-links li+li{margin-top:7px}
+.recall{margin-top:25px}
+.recall .extra{margin-top:10px}
+footer{border-top:1px solid var(--line);padding:23px 0 30px;font-size:.84rem;color:var(--muted)}
+footer p+p{margin-top:10px}
+.print-only{display:none}
+@media(max-width:720px){
+.wrap{width:calc(100% - 32px)}
+.top .wrap{align-items:flex-start;padding-block:14px}
+nav{justify-content:flex-end;gap:7px 12px;font-size:.8rem}
+.hero{padding:34px 0}
+.hero .intro{margin-top:18px}
+.columns,.model,.obligations{grid-template-columns:1fr}
+.columns{gap:20px}
+.estates{grid-template-columns:1fr;margin-block:18px}
+.estate{padding:13px 17px}
+.estate+.estate{border-left:0;border-top:1px solid var(--line)}
+.estate small{margin-top:2px}
+.lesson{padding-bottom:38px}
+.lesson-head{align-items:flex-start;gap:9px}
+.step{margin-top:3px}
+.comparison th,.comparison td{padding:10px 8px}
+.comparison{font-size:.86rem}
+}
+@media(max-width:420px){.top .wrap{flex-direction:column;gap:10px}nav{justify-content:flex-start}.duties{grid-template-columns:1fr;gap:16px}.obligations{gap:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media print{
+@page{size:A4;margin:14mm}
+body{background:white;color:#111;font-size:10.5pt;line-height:1.4}
+.wrap{width:100%}
+.top,nav,.hero-actions,.model-switch,.quiz,.no-print{display:none!important}
+h1{font-size:25pt;line-height:1.1;letter-spacing:-.03em}
+h2{font-size:16pt}h3{font-size:12pt}
+.hero{padding:0 0 18px}.hero .intro{font-size:11pt;margin-top:10px}
+.eyebrow{margin-bottom:9px}.scope{margin-top:12px}
+.lesson{padding-bottom:22px;break-inside:auto}
+.lesson-head{break-after:avoid}.source-label{margin-bottom:9px}
+.columns,.model{grid-template-columns:1fr 1fr;gap:14px}
+.pad,.model-play,.model-copy{padding:14px}
+.graph svg{max-width:300px}
+.estates{grid-template-columns:repeat(3,1fr)}
+.estate+.estate{border-top:0;border-left:1px solid var(--line)}
+.estate{padding:10px}
+.board,.example,.extra,.duties,.comparison tr,.church-ladder li{break-inside:avoid}
+.extra-content{display:block!important}
+.extra>summary{list-style:none}
+.extra-content p{margin:6px 0}
+.print-only{display:block}
+.print-test{break-before:page}
+.print-test ol{padding-left:23px}
+.print-test li{margin-bottom:15px;break-inside:avoid}
+.print-test p{margin-top:5px}
+.print-key{break-before:page}
+footer{padding-top:14px}
+footer a{text-decoration:none}
+}
+.subtopic{margin-top:30px;scroll-margin-top:22px}
+.subtopic>h3{font-size:clamp(1.2rem,2.4vw,1.55rem);margin-bottom:10px}
+.subtopic .source-label{margin-bottom:16px}
+.route{margin-top:16px}
+.route .columns{gap:20px}
+.route ol{padding-left:22px;margin:9px 0 0}
+.route li+li{margin-top:5px}
+.route a{text-decoration-color:#9bb756}
+.stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:20px 0}
+.stages li{padding:14px;border:1px solid var(--line);border-top:3px solid #9bb756;border-radius:12px;background:var(--mint)}
+.stages strong{display:block;margin-bottom:5px}
+.stages p{font-size:.92rem}
+.key-date{font-weight:780;white-space:nowrap}
+.dates-note{font-size:.88rem;color:var(--muted);margin-top:10px}
+.skills-summary{display:grid;gap:8px;list-style:none;padding:0;margin:15px 0 0}
+.skills-summary li{padding-left:14px;border-left:3px solid #9bb756}
+@media(max-width:600px){.stages{grid-template-columns:1fr}.stages li{padding:12px 15px}}
+@media print{.route{display:none}.subtopic{margin-top:18px}.stages{grid-template-columns:repeat(3,1fr)}.stages li{padding:8px}.key-date{white-space:normal}}
+
+.reading-route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:0;list-style:none;margin:23px 0 0}
+.reading-route a{display:block;height:100%;padding:12px 14px;border:1px solid var(--line);border-radius:13px;text-decoration:none;background:var(--white);font-size:.91rem}
+.reading-route a:hover{border-color:var(--green)}
+.reading-route small{display:block;color:var(--muted);margin-top:4px}
+.field-model{margin-top:24px}
+.year-switch{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.year-switch .pill{text-align:center;flex:1;padding-inline:12px}
+.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;list-style:none;padding:0;margin:20px 0 0}
+.field{border:1px solid #b8c5ac;border-radius:12px;overflow:hidden;background:var(--white);min-width:0}
+.field-label{display:block;padding:9px 5px;text-align:center;font-size:.81rem;font-weight:700}
+.field-art{height:92px;border-block:1px solid #bcc3a5;background:repeating-linear-gradient(45deg,#c1d17f 0 6px,#8ea452 6px 9px,#dce5b5 9px 15px)}
+.field[data-crop="spring"] .field-art{background:repeating-linear-gradient(135deg,#d9e8c1 0 8px,#97b58a 8px 11px,#eff4d8 11px 18px)}
+.field[data-crop="fallow"] .field-art{background:repeating-linear-gradient(0deg,#dfd2b7 0 9px,#b6a384 9px 12px,#e6dcc9 12px 20px)}
+.crop-name{display:block;text-align:center;padding:11px 3px;font-size:.92rem;font-weight:800}
+.field-model .model-copy{justify-content:flex-start}
+.field-model .terms{font-size:.94rem}
+.field-model .terms dd{margin-top:2px}
+.model-status{margin-top:15px;font-size:.92rem;min-height:4.7em}
+.rotation-table{font-size:.87rem}
+.rotation-table caption{text-align:left;font-weight:750;margin-bottom:8px}
+.rotation-table th:first-child{width:24%}
+.cause-chain{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:causes;margin:20px 0}
+.cause-chain li{border-top:3px solid #9bb756;padding:9px 5px 0 0;font-size:.94rem;counter-increment:causes}
+.cause-chain li:before{content:counter(causes) ". ";font-weight:800}
+.role-list{display:grid;gap:10px;margin-top:16px}
+.role-list>div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding-top:10px;border-top:1px solid var(--line)}
+.role-list dt{font-weight:800}.role-list dd{margin:0}
+.council{margin-top:20px}.council .stages{margin-bottom:0}
+.council .stages li{background:var(--white)}
+.town-places{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:19px}
+.town-places>div{border-top:1px solid var(--line);padding-top:10px}
+.town-places p{font-size:.94rem;margin-top:4px}
+.review-block{border-top:1px solid var(--line);padding-top:28px;margin-top:28px}
+.review-block>h3{font-size:1.35rem}.review-block .lead{margin-top:10px}
+.recall{margin-top:0}
+@media(max-width:850px){.reading-route{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cause-chain{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.role-list>div{grid-template-columns:1fr;gap:3px}.town-places{grid-template-columns:1fr}.model-status{min-height:0}.reading-route a{padding:10px 12px}}
+@media print{.reading-route,.year-switch{display:none!important}.field-art{print-color-adjust:exact;-webkit-print-color-adjust:exact}.fields{margin-top:10px}.field-art{height:55px}.model-status{min-height:0}.cause-chain{grid-template-columns:repeat(4,minmax(0,1fr))}.field-model{margin-top:14px}.town-places{grid-template-columns:1fr 1fr}.review-block{margin-top:18px;padding-top:16px}.field-model .model-copy{padding:12px}.role-list>div{grid-template-columns:95px 1fr}.rotation-table{font-size:9pt}}
+</style>
+</head>
+<body id="top">
+<header class="top"><div class="wrap">
+<a class="home" href="../../"><span class="home-mark" aria-hidden="true">К</span>Школа</a>
+<nav aria-label="Разделы урока"><a href="#village">Деревня</a><a href="#craft">Ремесло</a><a href="#trade">Торговля</a><a href="#city">Город</a><a href="#quiz">Проверка</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="page-title">
+<p class="eyebrow">История · 6 класс · 25 минут</p>
+<h1 id="page-title">Крестьяне<br>и горожане</h1>
+<p class="intro">Как работали в деревне, почему росли города и кто ими управлял. Разберись в понятиях, проследи смену посевов на схеме и подготовь устный ответ.</p>
+<p class="scope"><strong>Задание: «Изучить параграф 9».</strong><br>Все четыре пункта § 9, страницы 92–98. Учебник В. Р. Мединского и А. О. Чубарьяна, 2025, 3-е обновлённое издание.</p>
+<ol class="reading-route" aria-label="План изучения параграфа">
+<li><a href="#village"><strong>1. Деревня и её жители</strong><small>Пункт 1 · с. 92–94</small></a></li>
+<li><a href="#craft"><strong>2. Городские ремесленники</strong><small>Пункт 2 · с. 94–95</small></a></li>
+<li><a href="#trade"><strong>3. Купцы и денежные дела</strong><small>Пункт 3 · с. 95–96</small></a></li>
+<li><a href="#city"><strong>4. Городское управление</strong><small>Пункт 4 · с. 96–97</small></a></li>
+</ol>
+<div class="hero-actions no-print"><a class="action primary" href="#village">Начать изучение</a><a class="action" href="#quiz">Проверить себя</a><button type="button" class="action" id="print-button">Распечатать</button></div>
+</section>
+
+<section class="lesson" id="village" aria-labelledby="village-title">
+<div class="lesson-head"><span class="step">01</span><h2 id="village-title">Как жила крестьянская община?</h2></div>
+<p class="source-label">§ 9, пункт 1 · с. 92–94</p>
+<p class="lead">Крестьяне и горожане входили в третье сословие, которое называли «работающими». Крестьяне выращивали продукты и разводили скот. В хозяйстве трудилась вся семья.</p>
+<div class="columns copy">
+<div><h3>Деревня решает общие дела</h3><p><strong>Община</strong> объединяла крестьян одной деревни. Они выбирали <strong>старосту</strong>, вместе определяли сроки полевых работ, распределяли повинности, разбирали земельные споры и помогали нуждающимся.</p></div>
+<div><h3>Связь с сеньором</h3><p>Зависимые крестьяне несли повинности: работали на господской земле и отдавали продукты или деньги. Община организовывала жизнь деревни, но сама по себе не освобождала её жителей от власти сеньора.</p></div>
+</div>
+<div class="board model field-model" aria-labelledby="rotation-title">
+<div class="model-play">
+<h3 id="rotation-title">Трёхполье: что меняется каждый год?</h3>
+<p class="model-caption">Выбери год. Участки А, Б и В остаются на месте, а их назначение меняется.</p>
+<div class="year-switch" role="group" aria-label="Год трёхпольного цикла">
+<button type="button" class="pill year-choice" data-year="0" aria-pressed="true">Год 1</button>
+<button type="button" class="pill year-choice" data-year="1" aria-pressed="false">Год 2</button>
+<button type="button" class="pill year-choice" data-year="2" aria-pressed="false">Год 3</button>
+</div>
+<ol class="fields" aria-label="Три участка пашни">
+<li class="field" id="field-a" data-crop="winter"><span class="field-label">Участок А</span><div class="field-art" aria-hidden="true"></div><strong class="crop-name" id="crop-a">Озимые</strong></li>
+<li class="field" id="field-b" data-crop="spring"><span class="field-label">Участок Б</span><div class="field-art" aria-hidden="true"></div><strong class="crop-name" id="crop-b">Яровые</strong></li>
+<li class="field" id="field-c" data-crop="fallow"><span class="field-label">Участок В</span><div class="field-art" aria-hidden="true"></div><strong class="crop-name" id="crop-c">Пар</strong></li>
+</ol>
+<p class="model-status" id="rotation-status" role="status" aria-live="polite" aria-atomic="true">Год 1: А — озимые, Б — яровые, В — пар. Засеяны два участка из трёх.</p>
+</div>
+<div class="model-copy">
+<h3>Два участка засевают, один оставляют под паром</h3>
+<dl class="terms"><div><dt>Озимые</dt><dd>Сеют осенью. Посевы зимуют в земле.</dd></div><div><dt>Яровые</dt><dd>Сеют весной.</dd></div><div><dt>Пар</dt><dd>Участок временно не засевают, чтобы земля восстановилась. Его могут обрабатывать и использовать для выпаса.</dd></div></dl>
+<p class="note"><strong>Следи за участком А:</strong> озимые → яровые → пар. В четвёртом году цикл начинается снова. Под паром каждый год находится другой участок.</p>
+</div>
+</div>
+<details class="extra"><summary>Весь трёхлетний цикл в таблице</summary><div class="extra-content">
+<table class="comparison rotation-table"><caption>Условная схема трёхполья</caption><thead><tr><th scope="col">Год</th><th scope="col">Участок А</th><th scope="col">Участок Б</th><th scope="col">Участок В</th></tr></thead><tbody>
+<tr><th scope="row">Первый</th><td>Озимые</td><td>Яровые</td><td>Пар</td></tr><tr><th scope="row">Второй</th><td>Яровые</td><td>Пар</td><td>Озимые</td></tr><tr><th scope="row">Третий</th><td>Пар</td><td>Озимые</td><td>Яровые</td></tr>
+</tbody></table><p class="model-caption">Участки показаны условно. Определение трёхполья есть также в словаре учебника на с. 231.</p></div></details>
+<div class="example"><h3>Разобранный пример</h3><p>В первый год участок В оставили под паром. Во второй год на нём сеют озимые, в третий — яровые. Вывод: трёхполье означает <strong>чередование</strong>, а не постоянное пустое поле.</p></div>
+<details class="extra"><summary>Какие ещё изменения произошли в хозяйстве?</summary><div class="extra-content">
+<p>В XI–XIII веках шире применяли тяжёлый колёсный плуг, борону с металлическими зубьями и хомут для лошади. Водяные и ветряные мельницы помогали молоть зерно. Новые приёмы и орудия облегчали труд и способствовали росту урожаев.</p>
+<p>Крестьяне осваивали новые земли: вырубали леса и осушали болота. Безземельных крестьян, которых нанимали на работу, называли <strong>батраками</strong>. Часть продуктов стали выращивать для продажи. Натуральное хозяйство постепенно менялось.</p>
+<p>С XIV века распространялась замена прежних повинностей денежными платежами. Крестьяне могли выкупать личную свободу. Эти изменения происходили постепенно и не одинаково во всех странах.</p>
+</div></details>
+</section>
+
+<section class="lesson" id="craft" aria-labelledby="craft-title">
+<div class="lesson-head"><span class="step">02</span><h2 id="craft-title">Почему росли города и ремесло?</h2></div>
+<p class="source-label">§ 9, пункт 2 · с. 94–95</p>
+<p class="lead">Когда у крестьян появлялись лишние продукты, их можно было обменять или продать. Возрастал спрос на инструменты, обувь, посуду и другие изделия.</p>
+<ol class="cause-chain" aria-label="Как ремесло отделялось от сельского хозяйства"><li>Урожаи увеличиваются.</li><li>Появляются продукты для обмена.</li><li>Люди покупают изделия мастеров.</li><li>Часть мастеров занимается только ремеслом.</li></ol>
+<div class="columns copy"><div><h3>Удобное место для торговли</h3><p>Мастера переселялись к переправам и перекрёсткам дорог, к замкам и монастырям. Там было больше покупателей и легче продавать изделия. С XI века начался рост новых городов.</p></div><div><h3>Путь к личной свободе</h3><p>Учебник описывает правило: беглый зависимый крестьянин, проживший в городе <strong>год и один день</strong>, мог стать свободным. Это правило действовало там, где его признавали городские права.</p></div></div>
+<ol class="stages" aria-label="Путь ремесленника"><li><strong>1. Ученик</strong><p>Учится ремеслу у мастера несколько лет.</p></li><li><strong>2. Подмастерье</strong><p>Уже умеет работать, но ещё трудится у мастера.</p></li><li><strong>3. Мастер</strong><p>Доказал своё умение и имеет средства для собственной мастерской.</p></li></ol>
+<div class="board pad mint"><h3>Цех и его устав</h3><p><strong>Цех</strong> объединял ремесленников одной профессии в городе, например сапожников. Мастера выбирали старшину и принимали <strong>устав</strong>, то есть обязательные правила работы.</p><p class="note">Устав устанавливал требования к изделиям, рабочему времени, инструментам и числу учеников. Он помогал поддерживать качество и ограничивал конкуренцию. Стать мастером было трудно: требовались умение, деньги и согласие цеха.</p></div>
+<p class="model-caption">В Средние века цех был объединением людей. Это значение отличается от современного цеха как части завода.</p>
+</section>
+
+<section class="lesson" id="trade" aria-labelledby="trade-title">
+<div class="lesson-head"><span class="step">03</span><h2 id="trade-title">Как торговали и обращались с деньгами?</h2></div>
+<p class="source-label">§ 9, пункт 3 · с. 95–96</p>
+<p class="lead">Торговле мешали разбойники, пираты и пошлины за проезд через чужие владения. Купцам было выгодно объединяться для защиты своих товаров и прав.</p>
+<table class="comparison"><caption class="model-caption">Три объединения, которые важно различать</caption><thead><tr><th scope="col">Название</th><th scope="col">Кто объединялся</th><th scope="col">Для чего</th></tr></thead><tbody>
+<tr><th scope="row">Цех</th><td>Ремесленники одной профессии</td><td>Устанавливать правила ремесла и защищать интересы мастеров</td></tr>
+<tr><th scope="row">Гильдия</th><td>Купцы</td><td>Защищать торговлю и помогать друг другу</td></tr>
+<tr><th scope="row">Ганза</th><td>Торговый союз немецких городов и их купцов</td><td>Совместно защищать торговые пути и добиваться выгодных условий</td></tr>
+</tbody></table>
+<div class="columns copy" style="margin-top:22px"><div><h3>Где встречались продавцы и покупатели</h3><p><strong>Ярмарка</strong> — большой торг, который устраивали в определённом месте и в установленное время, часто раз в год. В морской торговле большую роль играли Венеция и Генуя; на севере Европы — купцы Ганзы.</p></div><div><h3>Почему понадобились менялы</h3><p>В разных землях обращались разные монеты. Купцу требовалось обменять деньги, занять недостающую сумму или передать сбережения на хранение. Развитие торговли создавало спрос на эти занятия.</p></div></div>
+<dl class="role-list"><div><dt>Меняла</dt><dd>За плату обменивает одни монеты на другие.</dd></div><div><dt>Ростовщик</dt><dd>Даёт деньги в долг под проценты: вернуть нужно больше, чем взял. Католическая Церковь осуждала ростовщичество.</dd></div><div><dt>Банкир</dt><dd>Занимается денежными операциями: выдаёт займы и принимает деньги на хранение.</dd></div></dl>
+<div class="example"><h3>Разобранный пример</h3><p>Купец привёз сукно на ярмарку. Сначала он обменял чужие монеты у <strong>менялы</strong>. Затем взял деньги в долг с условием вернуть бо́льшую сумму: это заём под проценты. Если деньги принимают на хранение, речь уже идёт и о банковском деле. Один человек мог выполнять несколько таких операций.</p></div>
+</section>
+
+<section class="lesson" id="city" aria-labelledby="city-title">
+<div class="lesson-head"><span class="step">04</span><h2 id="city-title">Кто управлял средневековым городом?</h2></div>
+<p class="source-label">§ 9, пункт 4 · с. 96–97</p>
+<div class="columns copy"><div><h3>От власти сеньора к самоуправлению</h3><p>Города возникали на землях феодалов и Церкви. Сеньоры собирали платежи и назначали чиновников. Богатевшие горожане стремились сами решать городские дела. В XI–XIII веках они выкупали права или добивались их борьбой.</p></div><div><h3>Почему помогал король</h3><p>Королю было выгодно ослабить непокорных феодалов. Города давали ему деньги, а он мог поддержать их права. Так у короля и горожан появлялся общий интерес.</p></div></div>
+<div class="board pad mint council"><h3>Управление вольным городом</h3>
+<ol class="stages" aria-label="Участники городского управления"><li><strong>Состоятельные горожане</strong><p>Имели право выбирать городской совет и входить в него.</p></li><li><strong>Магистрат</strong><p>Выборный городской совет, который решал дела города.</p></li><li><strong>Мэр или бургомистр</strong><p>Возглавлял городской совет.</p></li></ol>
+<p class="note"><strong>Самоуправление не означало равенства всех жителей.</strong> По учебнику, участие в выборах принадлежало только состоятельным горожанам. <strong>Ратуша</strong> — здание, в котором заседал совет.</p></div>
+<div class="town-places"><div><h3>Стены и ворота</h3><p>Помогали защищать город. Горожане дежурили у укреплений.</p></div><div><h3>Рыночная площадь</h3><p>Место торговли и встреч. Здесь находилась ратуша; важным зданием города был собор.</p></div><div><h3>Узкие улицы</h3><p>Внутри стен не хватало места. Верхние этажи домов часто выступали над нижними.</p></div><div><h3>Повседневная жизнь</h3><p>Отсутствие канализации создавало грязь. Часть горожан держала животных, а за стенами были сады и огороды.</p></div></div>
+<div class="review-block" id="compare"><h3>Главный вопрос: что общего и что различалось?</h3><p class="lead">Начни ответ с общего сословия. Затем сравни занятия, объединения и положение людей.</p>
+<table class="comparison"><thead><tr><th scope="col">Признак</th><th scope="col">Крестьяне</th><th scope="col">Горожане</th></tr></thead><tbody>
+<tr><th scope="row">Занятия</th><td>Земледелие и скотоводство</td><td>Ремесло, торговля, денежные операции</td></tr>
+<tr><th scope="row">Объединения</th><td>Община со старостой</td><td>Цехи ремесленников и купеческие гильдии</td></tr>
+<tr><th scope="row">Положение</th><td>Многие зависели от сеньора и несли повинности</td><td>Добивались личной свободы и самоуправления города</td></tr>
+<tr><th scope="row">Что их связывало</th><td colspan="2">Относились к третьему сословию. Деревня поставляла продукты и сырьё; город — ремесленные изделия и торговые услуги.</td></tr>
+</tbody></table>
+<p class="note"><strong>Временные ориентиры:</strong> XI–XIII века — изменения в хозяйстве и борьба городов за права; с XI века — рост новых городов; с XIV века — распространение денежных повинностей.</p></div>
+</section>
+
+<section class="lesson" id="quiz" aria-labelledby="quiz-title"><div class="lesson-head"><span class="step">?</span><h2 id="quiz-title">Семь вопросов для самопроверки</h2></div>
+<p class="lead">Выбери ответ. После ошибки появится подсказка, после верного ответа — объяснение. Считаются ответы с первой попытки.</p>
+<div class="quiz" role="region" aria-label="Самопроверка по параграфу 9">
+<div id="quiz-play"><div class="quiz-top"><p class="quiz-meta" id="quiz-progress">Вопрос 1 из 7</p><div class="progress-track" id="quiz-progressbar" role="progressbar" aria-label="Решено вопросов" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0"><div class="progress-fill" id="quiz-fill"></div></div></div>
+<h3 id="question" tabindex="-1">Какие дела решала крестьянская община?</h3><div class="options" id="options"></div><p class="feedback" id="feedback" role="status" aria-live="polite" aria-atomic="true"></p><button class="next" type="button" id="quiz-next" disabled>Следующий вопрос</button></div>
+<div id="quiz-done" hidden><h3 id="done-title" tabindex="-1">Проверка завершена</h3><p class="result-score" id="result-score"></p><p id="result-copy"></p><ul class="review-links" id="review-links"></ul><button class="next" type="button" id="quiz-restart">Пройти ещё раз</button></div>
+</div></section>
+
+<section class="lesson recall" id="homework" aria-labelledby="homework-title"><h2 id="homework-title">Подсказки к заданиям учебника</h2><p class="source-label" style="margin-top:10px">§ 9 · с. 98</p>
+<details class="extra"><summary>План устного ответа на 1–2 минуты</summary><div class="extra-content"><ol class="reasons"><li>Назови сословие, к которому относились крестьяне и горожане.</li><li>Расскажи о деревне: община, староста, повинности, трёхполье.</li><li>Объясни, почему ремесло отделилось от земледелия и где росли города.</li><li>Сравни цех и гильдию. Назови занятия менялы, ростовщика и банкира.</li><li>Расскажи, как город добивался свободы и кто им управлял. Закончи связью деревни и города.</li></ol></div></details>
+<details class="extra"><summary>Как разобрать пять итоговых вопросов</summary><div class="extra-content"><ol class="reasons"><li><strong>Иллюстрация рынка.</strong> Смотри на товары, инструменты и действия людей. Назови профессии и объясни, что рынок говорит о занятиях горожан.</li><li><strong>Община и феодал.</strong> Раздели ответ на две части: что община решала сама и какие обязанности жители несли перед сеньором.</li><li><strong>Отделение ремесла.</strong> Начни с роста урожая. Объясни, почему появились покупатели, которым нужны изделия мастера.</li><li><strong>Город, сеньор и король.</strong> Для каждого участника назови свой интерес. Затем объясни, чьи интересы совпали.</li><li><strong>Схема управления.</strong> Помести в неё состоятельных горожан, магистрат и его главу. Подпиши связи: «выбирают» и «возглавляет». Ратушу подпиши отдельно как здание.</li></ol></div></details>
+<details class="extra"><summary>Как читать источник о Ганзе</summary><div class="extra-content"><p>Найди в документе три темы: безопасность торговли, общие правила городов и поведение при военном конфликте. Для каждого ответа укажи пункт документа, на который опираешься.</p><p>В правиле о помощи осаждающему государю есть исключение: если государь является сеньором самого города, о чьей помощи идёт речь. Учитывай его, чтобы не превратить условное правило в безусловное.</p></div></details>
+<details class="extra"><summary>Как распределить понятия по группам</summary><div class="extra-content"><p>Предложи два заголовка: «Сельское хозяйство» и «Городское ремесло и торговля». Раздели между ними шесть слов из учебника. Для каждого слова добавь короткое определение и объясни свой выбор. Разделение идёт по основному занятию, с которым связано понятие.</p></div></details>
+</section>
+<section class="print-only print-test" id="print-test" aria-label="Задания для печати"></section><section class="print-only print-key" id="print-key" aria-label="Ответы к печатным заданиям"></section>
+</main>
+<footer><div class="wrap"><p><strong>Основа урока:</strong> В. Р. Мединский, А. О. Чубарьян. «История. Всеобщая история. История Средних веков». 6 класс. Просвещение, 2025. 3-е издание, обновлённое. § 9 «Крестьяне и горожане», с. 92–98; словарь, с. 231.</p><p><a href="https://my-uchebnik.ru/book/history/1/history-00000288.htm" target="_blank" rel="noopener noreferrer">Страницы учебника</a> · <a href="https://pubdoc.ru/doc/345290/vseobshhaya-istoriya-6-klass" target="_blank" rel="noopener noreferrer">Текст для сверки</a></p><p>Дополнительная сверка: <a href="https://www.worldhistory.org/Medieval_Guilds/" target="_blank" rel="noopener noreferrer">цехи и гильдии</a>, <a href="https://www.worldhistory.org/Medieval_Trades/" target="_blank" rel="noopener noreferrer">средневековые ремёсла</a>, <a href="https://www.hanse.org/en/the-medieval-hanseatic-league" target="_blank" rel="noopener noreferrer">история Ганзы</a>.</p><p>Объяснения изложены своими словами. Модель полей и учебные ситуации условны; вопросы для самопроверки составлены для этого урока.</p><p class="no-print"><a href="../../">Все предметы</a> · <a href="../senory-vassaly-tserkov/">Повторить § 7–8</a> · <a href="#top">К началу урока</a></p></div></footer>
+<noscript><p class="wrap">Конспект и таблицы доступны без JavaScript. Для изменения схемы и интерактивного теста нужно включить JavaScript.</p></noscript>
+
+<script>
+
+(() => {
+"use strict";
+const byId = (id) => document.getElementById(id);
+const crops = [
+  {name:"Озимые", key:"winter"},
+  {name:"Яровые", key:"spring"},
+  {name:"Пар", key:"fallow"}
+];
+const fields = ["a","b","c"];
+const labels = ["А","Б","В"];
+document.querySelectorAll(".year-choice").forEach((button) => {
+  button.addEventListener("click",() => {
+    const year = Number(button.dataset.year);
+    document.querySelectorAll(".year-choice").forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+    const summary = [];
+    fields.forEach((field,index) => {
+      const crop = crops[(index + year) % 3];
+      byId("field-" + field).dataset.crop = crop.key;
+      byId("crop-" + field).textContent = crop.name;
+      summary.push(labels[index] + " — " + crop.name.toLowerCase());
+    });
+    byId("rotation-status").textContent = "Год " + (year + 1) + ": " + summary.join(", ") + ". Засеяны два участка из трёх.";
+  });
+});
+
+const questions = [
+  {
+    "question": "Какие дела решала крестьянская община?",
+    "options": [
+      "Выбирала мэра и правила всеми городами.",
+      "Определяла сроки полевых работ, распределяла повинности и помогала нуждающимся.",
+      "Выдавала каждому крестьянину феод за военную службу."
+    ],
+    "correct": 1,
+    "hint": "Вспомни совместные дела жителей одной деревни и их работу на земле.",
+    "explanation": "Верно. Община организовывала жизнь деревни и выбирала старосту. Зависимость крестьян от сеньора при этом сохранялась.",
+    "section": "village",
+    "topic": "Община и её дела"
+  },
+  {
+    "question": "В нашей схеме участок А занят озимыми в первый год, яровыми во второй. Что будет на нём в третий год?",
+    "options": [
+      "Яровые каждый год.",
+      "И озимые, и яровые одновременно.",
+      "Пар: участок временно не засевают."
+    ],
+    "correct": 2,
+    "hint": "У каждого участка три состояния. Проверь, какое из них ещё не использовано в этом цикле.",
+    "explanation": "Верно. На участке А идёт цикл: озимые, яровые, пар. В четвёртом году снова озимые. Каждый год один из трёх участков находится под паром.",
+    "section": "village",
+    "topic": "Трёхполье и смена посевов"
+  },
+  {
+    "question": "Почему рост урожаев помог ремеслу стать отдельным занятием?",
+    "options": [
+      "Крестьяне могли обменять часть продуктов на изделия, и у мастеров стало больше покупателей.",
+      "Все крестьяне перестали нуждаться в инструментах.",
+      "Сельское хозяйство полностью исчезло."
+    ],
+    "correct": 0,
+    "hint": "Подумай, что крестьянин мог сделать с продуктами, которые оставались после обеспечения семьи.",
+    "explanation": "Верно. Спрос на инструменты, обувь и посуду позволял части мастеров сосредоточиться на ремесле. Города и деревни продолжали нуждаться друг в друге.",
+    "section": "craft",
+    "topic": "Отделение ремесла и рост городов"
+  },
+  {
+    "question": "Как верно различить цех, гильдию и Ганзу?",
+    "options": [
+      "Цех — купцы; гильдия — община; Ганза — мастерская.",
+      "Цех — ремесленники одной профессии; гильдия — купцы; Ганза — торговый союз городов.",
+      "Все три слова обозначают здание городского совета."
+    ],
+    "correct": 1,
+    "hint": "Сравни, кто объединяется: мастера одной профессии, торговцы или несколько городов.",
+    "explanation": "Верно. Цех регулирует ремесло, гильдия защищает интересы купцов, а Ганза объединяла торговые города и их купцов.",
+    "section": "trade",
+    "topic": "Цех, гильдия и Ганза"
+  },
+  {
+    "question": "Купец хочет только обменять монеты одной земли на монеты другой. Кто занимается именно таким делом?",
+    "options": [
+      "Подмастерье.",
+      "Староста крестьянской общины.",
+      "Меняла."
+    ],
+    "correct": 2,
+    "hint": "Вопрос об обмене денег. Не путай его с изготовлением вещей и управлением деревней.",
+    "explanation": "Верно. Меняла обменивает монеты. Ростовщик выдаёт деньги под проценты, а банкир также принимает деньги на хранение. Занятия могли совмещаться.",
+    "section": "trade",
+    "topic": "Денежные занятия горожан"
+  },
+  {
+    "question": "Почему король мог помогать городу в борьбе с сеньором?",
+    "options": [
+      "Город помогал королю деньгами, а союз ослаблял непокорного феодала.",
+      "Король хотел полностью прекратить торговлю.",
+      "Все горожане автоматически становились рыцарями."
+    ],
+    "correct": 0,
+    "hint": "Найди выгоду обеих сторон: что было нужно городу и что получал король.",
+    "explanation": "Верно. Горожане добивались прав, король получал поддержку и ослаблял самостоятельных феодалов. Их интересы могли совпадать.",
+    "section": "city",
+    "topic": "Город, сеньор и король"
+  },
+  {
+    "question": "Какая схема соответствует управлению вольным городом в учебнике?",
+    "options": [
+      "Все жители без исключения выбирают короля; ратуша — название должности.",
+      "Городом по-прежнему управляет только назначенный сеньором чиновник.",
+      "Состоятельные горожане выбирают магистрат; мэр или бургомистр возглавляет совет."
+    ],
+    "correct": 2,
+    "hint": "Самоуправление означает участие горожан, но средневековые избирательные права были ограничены.",
+    "explanation": "Верно. В выборах участвовали состоятельные горожане. Магистрат — совет, мэр или бургомистр — его глава, ратуша — здание для заседаний.",
+    "section": "city",
+    "topic": "Самоуправление и городские должности"
+  }
+];
+let position = 0;
+let firstTry = 0;
+let attempted = false;
+let solved = false;
+let review = new Map();
+const letters = ["А","Б","В"];
+function showQuestion(moveFocus){
+const q = questions[position];
+attempted = false;
+solved = false;
+byId("quiz-progress").textContent = "Вопрос " + (position + 1) + " из " + questions.length;
+byId("quiz-progressbar").setAttribute("aria-valuenow",String(position));
+byId("quiz-fill").style.width = (position / questions.length * 100) + "%";
+byId("question").textContent = q.question;
+byId("feedback").textContent = "";
+byId("feedback").removeAttribute("data-result");
+byId("quiz-next").disabled = true;
+byId("quiz-next").textContent = position === questions.length - 1 ? "Посмотреть результат" : "Следующий вопрос";
+byId("options").replaceChildren();
+q.options.forEach((text,index) => {
+const button = document.createElement("button");
+button.type = "button";
+button.className = "option";
+button.dataset.index = String(index);
+const letter = document.createElement("span");
+letter.className = "option-letter";
+letter.setAttribute("aria-hidden","true");
+letter.textContent = letters[index];
+const label = document.createElement("span");
+label.textContent = text;
+button.append(letter,label);
+button.addEventListener("click",() => answer(index,button));
+byId("options").append(button);
+});
+if(moveFocus) byId("question").focus();
+}
+function answer(index,button){
+if(solved) return;
+const q = questions[position];
+if(index === q.correct){
+if(!attempted) firstTry += 1;
+solved = true;
+button.dataset.result = "right";
+byId("feedback").dataset.result = "right";
+byId("feedback").textContent = q.explanation;
+byId("options").querySelectorAll("button").forEach((option) => {option.disabled = true;});
+byId("quiz-next").disabled = false;
+byId("quiz-progressbar").setAttribute("aria-valuenow",String(position + 1));
+byId("quiz-fill").style.width = ((position + 1) / questions.length * 100) + "%";
+}else{
+attempted = true;
+review.set(q.topic,q.section);
+button.dataset.result = "wrong";
+byId("feedback").dataset.result = "wrong";
+byId("feedback").textContent = "Пока неверно. " + q.hint + " Попробуй ещё раз.";
+}
+}
+function showResult(){
+byId("quiz-play").hidden = true;
+byId("quiz-done").hidden = false;
+byId("result-score").textContent = firstTry + " из " + questions.length + " с первой попытки";
+byId("result-copy").textContent = firstTry === questions.length ? "Все семь заданий решены сразу. Теперь объясни своими словами, как деревня и город были связаны друг с другом." : "Все задания разобраны. Перед устным ответом повтори темы, в которых потребовалась подсказка.";
+byId("review-links").replaceChildren();
+for(const [topic,section] of review){
+const li = document.createElement("li");
+const link = document.createElement("a");
+link.href = "#" + section;
+link.textContent = topic;
+li.append(link);
+byId("review-links").append(li);
+}
+byId("done-title").focus();
+}
+byId("quiz-next").addEventListener("click",() => {
+if(!solved) return;
+if(position === questions.length - 1){showResult();return;}
+position += 1;
+showQuestion(true);
+});
+byId("quiz-restart").addEventListener("click",() => {
+position = 0;firstTry = 0;review = new Map();
+byId("quiz-play").hidden = false;
+byId("quiz-done").hidden = true;
+showQuestion(true);
+});
+function preparePrint(){
+const title = document.createElement("h2");title.textContent = "Самопроверка: § 9. Крестьяне и горожане";
+const list = document.createElement("ol");
+questions.forEach((q) => {
+const li = document.createElement("li");
+const p = document.createElement("p");p.textContent = q.question;li.append(p);
+q.options.forEach((option,index) => {const row = document.createElement("p");row.textContent = letters[index] + ". " + option;li.append(row);});
+list.append(li);
+});
+byId("print-test").append(title,list);
+const keyTitle = document.createElement("h2");keyTitle.textContent = "Ответы и объяснения";
+const keyList = document.createElement("ol");
+questions.forEach((q) => {const li = document.createElement("li");li.textContent = letters[q.correct] + ". " + q.explanation;keyList.append(li);});
+byId("print-key").append(keyTitle,keyList);
+}
+let detailsBeforePrint = null;
+window.addEventListener("beforeprint",() => {
+if(detailsBeforePrint !== null) return;
+detailsBeforePrint = Array.from(document.querySelectorAll("details"),(item) => [item,item.open]);
+detailsBeforePrint.forEach(([item]) => {item.open = true;});
+});
+window.addEventListener("afterprint",() => {
+if(detailsBeforePrint === null) return;
+detailsBeforePrint.forEach(([item,wasOpen]) => {item.open = wasOpen;});
+detailsBeforePrint = null;
+});
+byId("print-button").addEventListener("click",() => window.print());
+preparePrint();
+showQuestion(false);
+})();
+</script>
+</body>
+</html>
