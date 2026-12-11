@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Добавлен урок «Побег, почки и стебель» по предмету «biology».
+
 - Добавлен урок «Starlight 6: Leonardo da Vinci — Special talents» по предмету «english».
 
 - Добавлен урок «Владимир, Ярослав и даты Руси» по предмету «history».
