@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Повторение § 12: борьба с половцами, восстание 1113 года, Устав о резах и закупах, Мстислав Великий. Схема походов, даты и семь вопросов.">
+<title>Русь при Владимире Мономахе · § 12 · 6 класс</title>
+<style>
+:root{--paper:#f8f7f1;--ink:#192d29;--muted:#4d625a;--line:#d6ddd2;--white:#fffefa;--mint:#e8f2e8;--green:#24493a;--lime:#d9ec90;--accent:#6443a6;--warm:#fbece3;--radius:24px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,dl{margin:0}
+a{color:inherit;text-underline-offset:3px}
+button,input,summary{font:inherit}
+button,summary{cursor:pointer}
+button{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+[hidden]{display:none!important}
+.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px}
+.home{display:inline-flex;align-items:center;gap:9px;font-weight:750;text-decoration:none;white-space:nowrap}
+.home-mark{display:inline-grid;place-items:center;width:33px;height:33px;border-radius:10px;background:var(--lime);color:var(--green)}
+nav{display:flex;flex-wrap:wrap;gap:10px 24px;font-size:.88rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{padding:46px 0 42px}
+.eyebrow{font-size:.84rem;font-weight:760;letter-spacing:.045em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+h1{font-size:clamp(2.2rem,5.4vw,4.3rem);line-height:1.04;letter-spacing:-.06em;font-weight:850;max-width:900px;text-wrap:balance}
+.hero .intro{max-width:760px;margin-top:22px;font-size:clamp(1.05rem,2.4vw,1.22rem);color:var(--muted)}
+.scope{margin-top:22px;padding-left:14px;border-left:3px solid #9bb756;max-width:810px;font-size:.95rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.action,.pill{min-height:44px;padding:8px 17px;border-radius:999px;border:1px solid var(--green);font-weight:730;font-size:.94rem;text-decoration:none;background:var(--white)}
+.action.primary{background:var(--green);color:white}
+.action:hover,.pill:hover{box-shadow:0 0 0 1px var(--green)}
+.lesson{padding-bottom:50px;scroll-margin-top:22px}
+.lesson-head{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}
+.step{font-size:.8rem;color:var(--green);font-weight:800;background:var(--lime);border-radius:999px;padding:3px 9px;white-space:nowrap}
+h2{font-size:clamp(1.45rem,3vw,2.2rem);line-height:1.16;letter-spacing:-.04em;font-weight:800;text-wrap:balance}
+h3{font-size:1.08rem;line-height:1.35;letter-spacing:-.015em}
+.source-label{font-size:.8rem;color:var(--muted);margin-bottom:18px}
+.lead{max-width:820px;color:var(--muted);margin-bottom:20px}
+.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.copy p+p{margin-top:13px}
+.board{border:1px solid var(--line);border-radius:var(--radius);background:var(--white);overflow:hidden}
+.pad{padding:clamp(18px,3vw,30px)}
+.mint{background:var(--mint)}
+.estates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:22px 0;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.estate{padding:18px;background:var(--mint)}
+.estate+.estate{border-left:1px solid var(--line)}
+.estate small{display:block;color:var(--muted);margin-top:5px;font-size:.9rem}
+.estate .role{font-weight:800;font-size:1.05rem}
+.duties{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.duty{border-top:3px solid #9bb756;padding-top:10px}
+.duty p{margin-top:5px;font-size:.94rem}
+.note{border-left:3px solid #9bb756;padding:9px 14px;margin-top:18px;font-size:.94rem;background:#eff4e9}
+.example{margin-top:16px;padding:15px 18px;border:1px solid var(--line);border-radius:16px;background:var(--white)}
+.example p{margin-top:7px}
+.model{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.model-play{padding:clamp(16px,3vw,28px);background:var(--mint)}
+.model-switch{display:grid;gap:9px;margin-top:16px}
+.pill{text-align:left;border-color:var(--line);border-radius:12px}
+.pill[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:white}
+.graph{margin-top:10px}
+.graph svg{display:block;width:100%;height:auto;max-width:445px;margin-inline:auto}
+.graph text{font-family:inherit}
+.model-copy{padding:clamp(19px,3vw,30px);display:flex;flex-direction:column;justify-content:center}
+.model-copy h3{font-size:1.25rem}
+.model-copy p{margin-top:12px}
+.model-caption{font-size:.84rem;color:var(--muted);margin-top:9px}
+.obligations{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.obligations p{margin-top:5px}
+.rule{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
+.date{display:inline-block;background:var(--lime);padding:3px 11px;border-radius:8px;font-size:1.45rem;font-weight:850;line-height:1.3}
+.comparison{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:21px;font-size:.94rem;background:var(--white)}
+.comparison th,.comparison td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.comparison thead th{background:var(--mint)}
+.comparison th:first-child{width:28%}
+.comparison tbody th{font-weight:700}
+.extra{margin-top:16px;border:1px solid var(--line);border-radius:16px;background:var(--white)}
+.extra summary{padding:13px 17px;font-weight:750}
+.extra-content{padding:0 17px 17px}
+.extra-content p+p{margin-top:10px}
+.church-ladder{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
+.church-ladder li{padding:9px 13px;border-left:3px solid #9bb756;background:var(--white);font-size:.94rem}
+.church-ladder li:first-child{background:var(--green);color:white;font-weight:750}
+.church-ladder li small{display:block;font-size:.84rem;color:var(--muted)}
+.church-ladder li:first-child small{color:#e8f2e8}
+.terms{display:grid;gap:11px;margin-top:18px}
+.terms>div{border-top:1px solid var(--line);padding-top:10px}
+.terms dt{font-weight:760}
+.terms dd{margin:4px 0 0;color:var(--muted)}
+.reasons{margin:0;padding-left:22px}
+.reasons li{padding-left:4px}
+.reasons li+li{margin-top:13px}
+.quiz{border-radius:var(--radius);background:#e7efe2;padding:clamp(18px,4vw,36px);border:1px solid #c9d9c7}
+.quiz-top{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:13px}
+.quiz-meta{color:var(--muted);font-size:.88rem;font-weight:740}
+.progress-track{width:140px;height:6px;border-radius:999px;background:#c9d9c7;overflow:hidden}
+.progress-fill{height:100%;background:var(--green);width:0}
+.quiz h3{font-size:clamp(1.14rem,2.5vw,1.45rem);max-width:850px;line-height:1.4}
+.options{display:grid;gap:9px;margin:20px 0 14px}
+.option{display:flex;align-items:flex-start;gap:12px;min-height:50px;border:1px solid var(--line);border-radius:12px;padding:12px 15px;text-align:left;background:var(--white)}
+.option:hover{border-color:var(--green)}
+.option-letter{flex:0 0 25px;font-weight:800;color:var(--muted)}
+.option[data-result="right"]{color:white;background:var(--green);border-color:var(--green)}
+.option[data-result="right"] .option-letter{color:white}
+.option[data-result="wrong"]{border-color:#ad4325;background:var(--warm)}
+.option:disabled{cursor:default;opacity:1}
+.feedback{min-height:1.6em;font-weight:650}
+.feedback[data-result="wrong"]{color:#78351f}
+.next{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--green);border-radius:999px;padding:9px 18px;min-height:44px;font-weight:750;background:var(--green);color:white;margin-top:15px}
+.next:disabled{border-color:#bacbbb;background:#d8e5d6;color:var(--muted);cursor:default}
+.result-score{font-size:clamp(1.7rem,4vw,2.8rem);font-weight:850;line-height:1.2;letter-spacing:-.04em;margin-bottom:12px}
+.review-links{padding-left:21px;margin:15px 0 0}
+.review-links li+li{margin-top:7px}
+.recall{margin-top:25px}
+.recall .extra{margin-top:10px}
+footer{border-top:1px solid var(--line);padding:23px 0 30px;font-size:.84rem;color:var(--muted)}
+footer p+p{margin-top:10px}
+.print-only{display:none}
+@media(max-width:720px){
+.wrap{width:calc(100% - 32px)}
+.top .wrap{align-items:flex-start;padding-block:14px}
+nav{justify-content:flex-end;gap:7px 12px;font-size:.8rem}
+.hero{padding:34px 0}
+.hero .intro{margin-top:18px}
+.columns,.model,.obligations{grid-template-columns:1fr}
+.columns{gap:20px}
+.estates{grid-template-columns:1fr;margin-block:18px}
+.estate{padding:13px 17px}
+.estate+.estate{border-left:0;border-top:1px solid var(--line)}
+.estate small{margin-top:2px}
+.lesson{padding-bottom:38px}
+.lesson-head{align-items:flex-start;gap:9px}
+.step{margin-top:3px}
+.comparison th,.comparison td{padding:10px 8px}
+.comparison{font-size:.86rem}
+}
+@media(max-width:420px){.top .wrap{flex-direction:column;gap:10px}nav{justify-content:flex-start}.duties{grid-template-columns:1fr;gap:16px}.obligations{gap:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media print{
+@page{size:A4;margin:14mm}
+body{background:white;color:#111;font-size:10.5pt;line-height:1.4}
+.wrap{width:100%}
+.top,nav,.hero-actions,.model-switch,.quiz,.no-print{display:none!important}
+h1{font-size:25pt;line-height:1.1;letter-spacing:-.03em}
+h2{font-size:16pt}h3{font-size:12pt}
+.hero{padding:0 0 18px}.hero .intro{font-size:11pt;margin-top:10px}
+.eyebrow{margin-bottom:9px}.scope{margin-top:12px}
+.lesson{padding-bottom:22px;break-inside:auto}
+.lesson-head{break-after:avoid}.source-label{margin-bottom:9px}
+.columns,.model{grid-template-columns:1fr 1fr;gap:14px}
+.pad,.model-play,.model-copy{padding:14px}
+.graph svg{max-width:300px}
+.estates{grid-template-columns:repeat(3,1fr)}
+.estate+.estate{border-top:0;border-left:1px solid var(--line)}
+.estate{padding:10px}
+.board,.example,.extra,.duties,.comparison tr,.church-ladder li{break-inside:avoid}
+.extra-content{display:block!important}
+.extra>summary{list-style:none}
+.extra-content p{margin:6px 0}
+.print-only{display:block}
+.print-test{break-before:page}
+.print-test ol{padding-left:23px}
+.print-test li{margin-bottom:15px;break-inside:avoid}
+.print-test p{margin-top:5px}
+.print-key{break-before:page}
+footer{padding-top:14px}
+footer a{text-decoration:none}
+}
+.subtopic{margin-top:30px;scroll-margin-top:22px}
+.subtopic>h3{font-size:clamp(1.2rem,2.4vw,1.55rem);margin-bottom:10px}
+.subtopic .source-label{margin-bottom:16px}
+.route{margin-top:16px}
+.route .columns{gap:20px}
+.route ol{padding-left:22px;margin:9px 0 0}
+.route li+li{margin-top:5px}
+.route a{text-decoration-color:#9bb756}
+.stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:20px 0}
+.stages li{padding:14px;border:1px solid var(--line);border-top:3px solid #9bb756;border-radius:12px;background:var(--mint)}
+.stages strong{display:block;margin-bottom:5px}
+.stages p{font-size:.92rem}
+.key-date{font-weight:780;white-space:nowrap}
+.dates-note{font-size:.88rem;color:var(--muted);margin-top:10px}
+.skills-summary{display:grid;gap:8px;list-style:none;padding:0;margin:15px 0 0}
+.skills-summary li{padding-left:14px;border-left:3px solid #9bb756}
+@media(max-width:600px){.stages{grid-template-columns:1fr}.stages li{padding:12px 15px}}
+@media print{.route{display:none}.subtopic{margin-top:18px}.stages{grid-template-columns:repeat(3,1fr)}.stages li{padding:8px}.key-date{white-space:normal}}
+
+.reading-route{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.92rem;margin-top:22px}
+.reading-route a{text-decoration-color:#9bb756}
+.section-copy>p+p{margin-top:13px}
+.campaign-model{margin-top:22px}
+.campaign-model .model-copy{justify-content:flex-start}
+.campaign-map{display:block;width:100%;height:auto;margin:20px auto 0}
+.campaign-map text{font-family:inherit;fill:var(--ink)}
+.campaign-map .zone{fill:#fffefa;stroke:#b8cdbb;stroke-width:2}
+.campaign-map .land-title{font-size:25px;font-weight:750}
+.campaign-map .land-subtitle{font-size:22px;fill:var(--muted)}
+.campaign-map .direction-label{font-size:23px;font-weight:700}
+.campaign-map .destination{fill:#24493a;stroke:#fffefa;stroke-width:3}
+.campaign-switch{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.campaign-switch .pill{padding:10px 8px;text-align:center;font-size:.9rem}
+.campaign-switch .pill span{display:block;font-size:.8rem;font-weight:600;margin-top:2px}
+.campaign-result{padding:8px 12px;border-left:3px solid #9bb756;background:var(--mint);font-weight:750;margin:15px 0}
+.campaign-facts{display:grid;gap:12px;margin:17px 0 0}
+.campaign-facts div{border-top:1px solid var(--line);padding-top:9px}
+.campaign-facts dt{font-size:.8rem;font-weight:750;color:var(--muted)}
+.campaign-facts dd{margin:4px 0 0;font-size:.95rem}
+.battle-table th:first-child{width:24%}
+.battle-table th:nth-child(2){width:39%}
+.compact-table th:first-child{width:24%}
+.law-table th:first-child{width:26%}
+.reason-chain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:20px 0}
+.reason-chain li{border-top:3px solid #9bb756;padding-top:10px}
+.reason-chain strong{display:block;margin-bottom:6px}
+.reason-chain p{font-size:.94rem}
+.terms-inline{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.terms-inline div{border-top:1px solid var(--line);padding-top:10px}
+.terms-inline dt{font-weight:760}
+.terms-inline dd{margin:4px 0 0;font-size:.95rem;color:var(--muted)}
+.answer-example{margin-top:20px;padding:17px 20px;background:var(--mint);border-radius:16px}
+.answer-example p{margin-top:9px}
+.study-dates{margin-top:20px}
+.study-dates th:first-child{width:25%}
+.source-links{overflow-wrap:anywhere}
+.source-links a{text-decoration-thickness:1px}
+.print-model-text{display:none}
+@media(max-width:720px){.reason-chain{grid-template-columns:1fr;gap:15px}.terms-inline{grid-template-columns:1fr;gap:12px}.battle-table{font-size:.82rem}.battle-table th:first-child{width:23%}.battle-table th:nth-child(2){width:39%}.campaign-switch .pill{padding:9px 5px}.campaign-switch .pill span{font-size:.76rem}}
+@media print{.campaign-model{display:block}.campaign-model .model-play,.campaign-model .model-copy{display:none}.print-model-text{display:block;padding:13px}.reason-chain{grid-template-columns:repeat(3,1fr);gap:12px}.terms-inline{grid-template-columns:1fr 1fr}.answer-example{padding:12px}.source-links{font-size:8.5pt}}
+</style>
+</head>
+<body id="top">
+<header class="top"><div class="wrap"><a class="home" href="../../"><span class="home-mark" aria-hidden="true">К</span>Школа</a><nav aria-label="Разделы урока"><a href="#campaigns">Походы</a><a href="#uprising">1113 год</a><a href="#rule">Правление</a><a href="#quiz">Проверка</a></nav></div></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="page-title"><p class="eyebrow">История России · 6 класс · 20 минут</p><h1 id="page-title">Русь при Владимире<br>Мономахе</h1><p class="intro">Повтори, как князья добились побед над половцами, зачем Мономах изменил законы и почему при нём сохранялось единство Руси.</p><p class="scope"><strong>Задание: «Повторить параграф 12».</strong><br>Все четыре пункта § 12, страницы 56–62. Учебник истории России В. Р. Мединского и А. В. Торкунова, 2025, 3-е обновлённое издание.</p>
+<nav class="reading-route" aria-label="План повторения"><a href="#raids">1. Поражения</a><a href="#campaigns">2. Перелом в борьбе</a><a href="#uprising">3. Восстание</a><a href="#rule">4. Единство Руси</a></nav>
+<div class="hero-actions no-print"><a class="action primary" href="#raids">Повторить тему</a><a class="action" href="#quiz">Проверить себя</a><button type="button" class="action" id="print-button">Распечатать</button></div></section>
+
+<section class="lesson section-copy" id="raids" aria-labelledby="raids-title"><div class="lesson-head"><span class="step">01</span><h2 id="raids-title">Почему половцы побеждали русские дружины?</h2></div><p class="source-label">Пункт 1 · набеги 1068 и 1093 годов</p><p class="lead"><strong>Половцы, или кипчаки,</strong> — кочевники, занявшие степи после ослабления печенегов. Их набеги разоряли южные земли Руси. Людей уводили в плен, хозяйство страдало.</p><p>Княжеские <strong>усобицы</strong>, то есть войны князей между собой, ослабляли оборону. Половецкая конница действовала согласованно, а князьям было трудно договориться о постоянной общей защите.</p>
+<table class="comparison compact-table"><thead><tr><th scope="col">Дата и место</th><th scope="col">Что произошло</th></tr></thead><tbody><tr><th scope="row">1068 · река Альта</th><td>Половцы разбили войска Ярославичей. После поражения киевляне потребовали у Изяслава оружие и коней. Его отказ вызвал восстание.</td></tr><tr><th scope="row">1093 · река Стугна</th><td>Святополк Изяславич выступил против половцев вместе с Владимиром Мономахом и Ростиславом Всеволодовичем. Русские войска потерпели поражение.</td></tr></tbody></table>
+<p class="note">В этих битвах князья уже могли выступать вместе. Для успеха одного объединения отрядов было мало: нужны были согласованные действия, подготовка и опытное руководство.</p>
+<details class="extra"><summary>Кто такой Владимир Мономах?</summary><div class="extra-content"><p>Владимир Всеволодович Мономах — сын Всеволода и внук Ярослава Мудрого. До княжения в Киеве он уже был опытным военачальником. По учебнику, имя «Мономах» связано с византийским родом его матери.</p><p><strong>Различай двух Владимиров:</strong> Владимир Святой связан с крещением Руси в 988 году; Владимир Мономах — с походом 1111 года и княжением в Киеве в 1113–1125 годах.</p></div></details>
+</section>
+
+<section class="lesson section-copy" id="campaigns" aria-labelledby="campaigns-title"><div class="lesson-head"><span class="step">02</span><h2 id="campaigns-title">Как удалось добиться перелома?</h2></div><p class="source-label">Пункт 2 · борьба с половцами</p><p class="lead">Мономах призывал князей действовать сообща и сам участвовал в походах. Постепенно русские войска перешли к крупным наступательным действиям в Половецкой степи.</p>
+<div class="board model campaign-model" aria-labelledby="model-title"><div class="model-play"><h3 id="model-title">Сравни три события</h3><p class="model-caption">Выбери год. На схеме меняются направление похода, место столкновения и результат.</p><div class="model-switch campaign-switch" role="group" aria-label="Выбор события"><button class="pill" type="button" id="event-1068" aria-pressed="true" aria-controls="campaign-status">1068<span>Альта</span></button><button class="pill" type="button" id="event-1093" aria-pressed="false" aria-controls="campaign-status">1093<span>Стугна</span></button><button class="pill" type="button" id="event-1111" aria-pressed="false" aria-controls="campaign-status">1111<span>Сальница</span></button></div>
+<svg class="campaign-map" viewBox="0 0 560 280" role="img" aria-labelledby="map-title map-desc"><title id="map-title">Направление похода 1068 года</title><desc id="map-desc">Половцы наступают из степи на Русь. На реке Альте войска Ярославичей терпят поражение.</desc><defs><marker id="arrow-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#24493a"/></marker></defs><rect class="zone" x="8" y="10" width="254" height="115" rx="17"/><rect class="zone" x="298" y="10" width="254" height="115" rx="17"/><text class="land-title" x="135" y="52" text-anchor="middle">Русские</text><text class="land-title" x="135" y="84" text-anchor="middle">земли</text><text class="land-title" x="425" y="52" text-anchor="middle">Половецкая</text><text class="land-title" x="425" y="84" text-anchor="middle">степь</text><path id="campaign-arrow" d="M 425 153 L 135 153" fill="none" stroke="#24493a" stroke-width="6" marker-end="url(#arrow-head)"/><text class="direction-label" id="campaign-direction" x="280" y="200" text-anchor="middle">Набег половцев</text><circle class="destination" id="campaign-point" cx="135" cy="237" r="8"/><text class="land-subtitle" id="campaign-place" x="155" y="245">Альта</text></svg>
+<p class="model-caption">Условная схема направления походов. Это не географическая карта.</p></div><div class="model-copy" id="campaign-status" role="status" aria-live="polite" aria-atomic="true"><h3 id="campaign-heading">1068: поражение на Альте</h3><p class="campaign-result" id="campaign-result">Победа половцев</p><dl class="campaign-facts"><div><dt>Кто участвовал со стороны Руси</dt><dd id="campaign-people">Изяслав, Святослав и Всеволод Ярославичи.</dd></div><div><dt>Что важно понять</dt><dd id="campaign-explanation">Войска нескольких князей выступили вместе, но не сумели остановить половцев. Усобицы и трудности общей обороны ослабляли Русь.</dd></div></dl></div><div class="print-model-text"><h3>Сравнение событий</h3><p>1068, Альта: поражение Ярославичей во время половецкого вторжения. 1093, Стугна: поражение войск Святополка, Мономаха и Ростислава. 1111, Сальница: победа общего войска русских князей в походе в Половецкую степь. Последовательность показывает переход от неудач в отражении набегов к успешному наступлению.</p></div></div>
+<div class="example"><h3>Разобранный пример</h3><p><strong>Почему 1111 год считают важным?</strong> Выбери его на схеме: русские князья идут общим войском в степь и побеждают на Сальнице. Они сами берут инициативу. Мономах добился крупного успеха ещё <strong>до</strong> своего княжения в Киеве.</p></div>
+<ol class="reason-chain"><li><strong>Общие действия</strong><p>Князья соединяли силы для защиты Руси.</p></li><li><strong>Продуманный поход</strong><p>Войско шло в степь, чтобы нанести удар по противнику вдали от русских городов.</p></li><li><strong>Опыт Мономаха</strong><p>Князь умело организовывал военные действия. В приведённом в учебнике объяснении историка подчёркнуто сочетание пехоты и конницы.</p></li></ol>
+<details class="extra"><summary>Таблица: борьба русских князей с половцами</summary><div class="extra-content"><table class="comparison battle-table"><caption class="model-caption">События параграфа. Эпизод 1095 года относится к переговорам и последующему столкновению.</caption><thead><tr><th scope="col">Дата и место</th><th scope="col">Участники со стороны Руси</th><th scope="col">Результат</th></tr></thead><tbody><tr><th scope="row">1068 · Альта</th><td>Изяслав, Святослав, Всеволод Ярославичи</td><td>Поражение от половцев</td></tr><tr><th scope="row">1093 · Стугна</th><td>Святополк Изяславич, Владимир Мономах, Ростислав Всеволодович</td><td>Поражение от половцев</td></tr><tr><th scope="row">1095 · у Переяславля</th><td>Владимир Мономах и его дружина</td><td>Половецких послов убили, отряд разгромили; княжича-заложника вернули</td></tr><tr><th scope="row">1096 · Трубеж</th><td>Владимир Мономах и Святополк Изяславич</td><td>Победа над половцами</td></tr><tr><th scope="row">1111 · Сальница</th><td>Общее войско русских князей, включая Святополка и Мономаха</td><td>Крупная победа в Половецкой степи</td></tr></tbody></table></div></details>
+<details class="extra"><summary>Почему поход 1111 года сравнивают с крестовым?</summary><div class="extra-content"><p>Поход сопровождало духовенство, перед войском несли иконы. Борьбе с половцами придавали религиозный смысл. Сходство заключалось в религиозном обосновании войны.</p><p>Русские князья воевали в степи ради безопасности Руси. Участники <strong>Первого крестового похода 1096–1099 годов</strong> стремились завоевать Святую землю и Иерусалим. Поход завершился взятием Иерусалима в 1099 году. На Востоке появились государства крестоносцев.</p><p><strong>1054 год:</strong> разделение христианской церкви на католическую и православную. Православие — восточная ветвь христианства, к которой относилась Церковь на Руси.</p></div></details>
+</section>
+
+<section class="lesson section-copy" id="uprising" aria-labelledby="uprising-title"><div class="lesson-head"><span class="step">03</span><h2 id="uprising-title">Почему Киев восстал в 1113 году?</h2></div><p class="source-label">Пункт 3 · Киевское восстание</p><p class="lead"><strong>Ростовщики</strong> давали деньги в долг под проценты. Из-за тяжёлых условий займа должники теряли свободу. После смерти князя Святополка Изяславича в Киеве вспыхнуло восстание.</p>
+<ol class="reason-chain"><li><strong>Тяжёлые долги</strong><p>Большие проценты делали возврат денег трудным. Росло недовольство закабалением.</p></li><li><strong>Восстание</strong><p>В 1113 году начались нападения на ростовщиков и княжеских людей.</p></li><li><strong>Приглашение Мономаха</strong><p>Киевляне рассчитывали, что авторитетный князь восстановит порядок и облегчит положение должников.</p></li></ol>
+<dl class="terms-inline"><div><dt>Резы</dt><dd>Проценты, которые платили за пользование чужими деньгами.</dd></div><div><dt>Закуп</dt><dd>Человек, зависевший от хозяина из-за взятой купы, то есть долга.</dd></div></dl>
+<p class="note"><strong>Различай два киевских восстания:</strong> в 1068 году поводом стал отказ князя выдать оружие после военного поражения; в 1113 году причиной было недовольство долгами и действиями ростовщиков.</p>
+<details class="extra"><summary>Как охарактеризовать Святополка Изяславича?</summary><div class="extra-content"><p>Ответ должен опираться на поступки. Святополк участвовал в борьбе с половцами, строил храмы и поддерживал монастырь. Но учебник также связывает его правление с покровительством ростовщикам, корыстью и ростом недовольства в Киеве.</p><p>Мономаха пригласили благодаря его авторитету, опыту и способности защитить Русь. Смерть прежнего князя создала возможность сменить правителя.</p></div></details>
+</section>
+
+<section class="lesson section-copy" id="rule" aria-labelledby="rule-title"><div class="lesson-head"><span class="step">04</span><h2 id="rule-title">Как Мономах укреплял единство Руси?</h2></div><p class="source-label">Пункт 4 · последние годы политического единства</p><p class="lead"><strong>Владимир Мономах княжил в Киеве в 1113–1125 годах.</strong> Он успокоил восстание, изменил правила взыскания долгов и сдерживал княжеские усобицы.</p>
+<h3>Устав о резах и закупах · 1113 год</h3><p style="margin-top:10px">Устав дополнил Русскую Правду. Он ограничивал произвол ростовщиков и защищал закупов.</p>
+<table class="comparison law-table"><thead><tr><th scope="col">Что изменилось</th><th scope="col">Как понять</th></tr></thead><tbody><tr><th scope="row">Ограничение резов</th><td>В изложении учебника проценты не должны были превышать половины суммы долга, то есть 50%.</td></tr><tr><th scope="row">Защита должника</th><td>Закон защищал закупов от незаконного обращения в полные холопы и смягчал положение должников.</td></tr><tr><th scope="row">Возможность заработать</th><td>Закуп мог отправиться искать деньги для погашения долга. Господин не должен был удерживать его.</td></tr></tbody></table>
+<div class="example"><h3>Разобранный пример</h3><p>Закуп хочет заработать деньги и вернуть купу. Устав защищает такую возможность. Это ещё не означает, что долг уже погашен: его всё равно нужно вернуть.</p></div>
+<div class="duties"><div class="duty"><h3>Порядок помогал хозяйству</h3><p>Когда усобиц и набегов стало меньше, земледельцы, ремесленники и торговцы могли трудиться спокойнее. Развивались города и торговля.</p></div><div class="duty"><h3>Мстислав продолжил курс отца</h3><p><strong>Мстислав Великий правил в Киеве в 1125–1132 годах.</strong> Он продолжал борьбу с половцами и поддерживал единство Руси.</p></div></div>
+<details class="extra"><summary>«Поучение»: каким должен быть правитель?</summary><div class="extra-content"><p>Мономах оставил наставление детям. По отрывку в учебнике можно выделить <strong>трудолюбие, милосердие, уважение к людям, стремление учиться и личную ответственность</strong>.</p><table class="comparison compact-table"><thead><tr><th scope="col">Качество</th><th scope="col">Чем подтвердить</th></tr></thead><tbody><tr><th scope="row">Трудолюбие</th><td>Князь советует избегать лени и самому заниматься делами.</td></tr><tr><th scope="row">Милосердие</th><td>Призывает помогать бедным, навещать больных, беречь человеческую жизнь.</td></tr><tr><th scope="row">Уважение</th><td>Советует почитать старших и приветливо встречать гостей.</td></tr><tr><th scope="row">Учёба</th><td>Напоминает сохранять полезные знания и осваивать новое.</td></tr></tbody></table><p class="note">Для ответа по источнику назови качество, затем перескажи совет из текста, который его подтверждает.</p></div></details>
+<div class="answer-example"><h3>Короткий ответ на главный вопрос</h3><p>Перелома в борьбе с половцами добились благодаря общим действиям князей и военному опыту Владимира Мономаха. Походы в степь ослабили угрозу набегов. Мономах сдерживал усобицы и защищал должников новым законом. Его сын Мстислав продолжил эту политику, поэтому единство Руси ещё сохранялось.</p></div>
+</section>
+
+<section class="lesson" id="quiz" aria-labelledby="quiz-title"><div class="lesson-head"><span class="step">?</span><h2 id="quiz-title">Семь вопросов для самопроверки</h2></div><p class="lead">При ошибке появится подсказка. После правильного ответа — объяснение. Считаются ответы с первой попытки.</p><div class="quiz" role="region" aria-label="Самопроверка по Владимиру Мономаху"><div id="quiz-play"><div class="quiz-top"><p class="quiz-meta" id="quiz-progress">Вопрос 1 из 7</p><div class="progress-track" id="quiz-progressbar" role="progressbar" aria-label="Решено вопросов" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0"><div class="progress-fill" id="quiz-fill"></div></div></div><h3 id="question" tabindex="-1">Что ослабляло оборону Руси?</h3><div class="options" id="options"></div><p class="feedback" id="feedback" role="status" aria-live="polite" aria-atomic="true"></p><button class="next" type="button" id="quiz-next" disabled>Следующий вопрос</button></div><div id="quiz-done" hidden><h3 id="done-title" tabindex="-1">Проверка завершена</h3><p class="result-score" id="result-score"></p><p id="result-copy"></p><ul class="review-links" id="review-links"></ul><button class="next" type="button" id="quiz-restart">Пройти ещё раз</button></div></div></section>
+
+<section class="lesson recall" id="recall" aria-labelledby="recall-title"><h2 id="recall-title">Что помнить перед уроком</h2><table class="comparison study-dates"><thead><tr><th scope="col">Дата</th><th scope="col">Опорное событие</th></tr></thead><tbody><tr><th scope="row">1068</th><td>Поражение Ярославичей на Альте</td></tr><tr><th scope="row">1093</th><td>Поражение русских князей на Стугне</td></tr><tr><th scope="row">1111</th><td>Общерусский поход против половцев, победа на Сальнице</td></tr><tr><th scope="row">1113</th><td>Восстание в Киеве, начало киевского княжения Мономаха, Устав о резах и закупах</td></tr><tr><th scope="row">1113–1125</th><td>Княжение Владимира Мономаха в Киеве</td></tr><tr><th scope="row">1125–1132</th><td>Княжение Мстислава Великого в Киеве</td></tr></tbody></table>
+<details class="extra"><summary>Подсказка к хронологии на странице 62</summary><div class="extra-content"><p>Подпиши годы четырёх событий: Альта, общий поход, Устав, начало княжения Мстислава. Затем расположи даты по возрастанию.</p><p><strong>Проверка:</strong> 1068 → 1111 → 1113 → 1125. Победоносный поход предшествовал киевскому княжению Мономаха.</p></div></details>
+<details class="extra"><summary>План устного ответа</summary><div class="extra-content"><ol class="reasons"><li>Кто такие половцы и почему их набеги были опасны?</li><li>Где русские князья потерпели поражения в 1068 и 1093 годах?</li><li>Что изменилось в борьбе и чем важен 1111 год?</li><li>Из-за чего Киев восстал в 1113 году?</li><li>Что изменил Устав о резах и закупах?</li><li>Как Мономах и Мстислав сохраняли единство Руси?</li></ol></div></details>
+<details class="extra"><summary>Частые ошибки</summary><div class="extra-content"><ul class="reasons"><li><strong>1111</strong> — поход; <strong>1113</strong> — восстание, Устав и начало княжения в Киеве.</li><li><strong>Резы</strong> — проценты; <strong>купа</strong> — долг. Это разные понятия.</li><li>Устав смягчил положение должников. Он не отменил все долги и не сделал всех зависимых людей свободными.</li><li>Половцы — противники Мономаха в этом параграфе. Их нельзя заменять печенегами или монголами.</li><li>Мстислав Великий — сын Мономаха, правивший после него.</li></ul></div></details>
+</section><section class="print-only print-test" id="print-test" aria-label="Задания для печати"></section><section class="print-only print-key" id="print-key" aria-label="Ответы к печатным заданиям"></section>
+</main>
+<footer><div class="wrap source-links"><p><strong>Основной источник:</strong> В. Р. Мединский, А. В. Торкунов. «История. История России. IX — начало XVI в.». 6 класс. Просвещение, 2025, 3-е обновлённое издание. § 12 «Русь при Владимире Мономахе», с. 56–62. <a href="https://pubdoc.ru/doc/362457/istoriya-rossii-6-klass-medinskiy" target="_blank" rel="noopener noreferrer">Электронный текст</a>.</p><p><strong>Дополнительная сверка:</strong> <a href="https://www.prlib.ru/news/658139" target="_blank" rel="noopener noreferrer">Президентская библиотека: Владимир Мономах и его политика</a>; <a href="https://lib.pushkinskijdom.ru/Default.aspx?tabid=4947" target="_blank" rel="noopener noreferrer">ИРЛИ РАН: Русская Правда</a>; <a href="https://lib.pushkinskijdom.ru/Default.aspx?tabid=4874" target="_blank" rel="noopener noreferrer">«Поучение» Мономаха</a>; <a href="https://rusmuseumvrm.ru/data/collections/engraving/gr.-12422/index.php" target="_blank" rel="noopener noreferrer">Русский музей: победа на Сальнице</a>.</p><p>Объяснения и вопросы составлены для повторения. Формулировки закона даны на уровне указанного учебника. Схема показывает направления походов условно; точное современное местоположение Сальницы не отмечается.</p><p class="no-print"><a href="../../">Все предметы</a> · <a href="../nasledniki-yaroslava/">Повторить § 10–11</a> · <a href="#top">К началу урока</a></p></div></footer><noscript><p class="wrap">Конспект и таблицы доступны без JavaScript. Для изменения схемы и прохождения теста нужно включить JavaScript.</p></noscript>
+
+<script>
+
+(() => {
+"use strict";
+const byId = (id) => document.getElementById(id);
+const campaignStates = {
+  "1068": {heading:"1068: поражение на Альте",result:"Победа половцев",people:"Изяслав, Святослав и Всеволод Ярославичи.",explanation:"Войска нескольких князей выступили вместе, но не сумели остановить половцев. Усобицы и трудности общей обороны ослабляли Русь.",direction:"Набег половцев",place:"Альта",arrow:"M 425 153 L 135 153",point:135,label:155,anchor:"start",desc:"Половцы наступают из степи на Русь. На реке Альте войска Ярославичей терпят поражение."},
+  "1093": {heading:"1093: поражение на Стугне",result:"Победа половцев",people:"Святополк Изяславич, Владимир Мономах и Ростислав Всеволодович.",explanation:"Мономах советовал избежать обострения, но Святополк решил сражаться. Совместное выступление князей закончилось неудачей: общего войска без удачного плана было недостаточно.",direction:"Набег половцев",place:"Стугна",arrow:"M 425 153 L 135 153",point:135,label:155,anchor:"start",desc:"Половцы вторгаются на Русь. На реке Стугне войска Святополка, Мономаха и Ростислава терпят поражение."},
+  "1111": {heading:"1111: победа на Сальнице",result:"Победа русских князей",people:"Общее войско русских князей, включая Святополка Изяславича и Владимира Мономаха.",explanation:"Князья организовали поход в Половецкую степь. Русское войско само наступало и нанесло противнику крупное поражение. Военный опыт Мономаха помог согласовать действия.",direction:"Общий поход князей",place:"Сальница",arrow:"M 135 153 L 425 153",point:425,label:405,anchor:"end",desc:"Общее войско русских князей идёт из Руси в Половецкую степь. На реке Сальнице оно побеждает половцев."}
+};
+function showCampaign(year){
+  const state = campaignStates[year];
+  Object.keys(campaignStates).forEach(key => byId("event-"+key).setAttribute("aria-pressed",String(key === year)));
+  byId("campaign-heading").textContent=state.heading;
+  byId("campaign-result").textContent=state.result;
+  byId("campaign-people").textContent=state.people;
+  byId("campaign-explanation").textContent=state.explanation;
+  byId("campaign-direction").textContent=state.direction;
+  byId("campaign-place").textContent=state.place;
+  byId("campaign-place").setAttribute("x",String(state.label));
+  byId("campaign-place").setAttribute("text-anchor",state.anchor);
+  byId("campaign-point").setAttribute("cx",String(state.point));
+  byId("campaign-arrow").setAttribute("d",state.arrow);
+  byId("map-title").textContent="Направление похода " + year + " года";
+  byId("map-desc").textContent=state.desc;
+}
+Object.keys(campaignStates).forEach(year => byId("event-"+year).addEventListener("click",()=>showCampaign(year)));
+
+const questions = [
+  {
+    "question": "Какая общая причина помогает объяснить поражения русских князей от половцев в 1068 и 1093 годах?",
+    "options": [
+      "На Руси ещё не умели строить укреплённые города.",
+      "Усобицы ослабляли русские дружины, а половцы действовали слаженно.",
+      "Русские дружины состояли только из пеших воинов."
+    ],
+    "correct": 1,
+    "hint": "Сравни отношения между князьями и действия их противников. Что мешало князьям сосредоточиться на защите Руси?",
+    "explanation": "Верно. Княжеские распри ослабляли дружины. Половцы умело использовали это и действовали согласованно. В 1068 году русские войска проиграли на Альте, в 1093 году — на Стугне.",
+    "section": "raids",
+    "topic": "Причины поражений от половцев"
+  },
+  {
+    "question": "Что помогло русским князьям победить половцев в походе 1111 года?",
+    "options": [
+      "Объединение сил и совместный поход в Половецкую степь.",
+      "Ожидание набега только за стенами своих городов.",
+      "Привлечение половцев к борьбе с другими русскими князьями."
+    ],
+    "correct": 0,
+    "hint": "Подумай, как меняется положение войска, когда оно само начинает поход, и зачем нужны согласованные действия союзников.",
+    "explanation": "Верно. Мономах организовывал общую борьбу князей и переносил военные действия в степь. В 1111 году русское войско одержало победу на реке Сальнице.",
+    "section": "campaigns",
+    "topic": "Общерусский поход 1111 года"
+  },
+  {
+    "question": "Что вызвало Киевское восстание 1113 года?",
+    "options": [
+      "Отказ князя выдать киевлянам оружие и коней после поражения на Альте.",
+      "Повышение процентов по долгам Владимиром Мономахом.",
+      "Недовольство ростовщиками: большие проценты и долги приводили людей к потере свободы."
+    ],
+    "correct": 2,
+    "hint": "Не смешивай два киевских восстания. В этом случае важно положение людей, которые занимали деньги и не могли расплатиться.",
+    "explanation": "Верно. Долги и большие проценты разоряли людей и делали их зависимыми. Восстание началось после смерти Святополка в 1113 году; тогда в Киев позвали Мономаха. Отказ выдать оружие относится к 1068 году.",
+    "section": "uprising",
+    "topic": "Причины восстания 1113 года"
+  },
+  {
+    "question": "Когда Владимир Всеволодович Мономах княжил в Киеве?",
+    "options": [
+      "1113–1125 годы.",
+      "978/980–1015 годы.",
+      "1125–1132 годы."
+    ],
+    "correct": 0,
+    "hint": "Это княжение началось после Киевского восстания, значительно позднее Крещения Руси, и предшествовало правлению его сына.",
+    "explanation": "Верно. Мономах княжил в Киеве в 1113–1125 годах. Владимир Святой правил в 978/980–1015 годах, а Мстислав Великий — в 1125–1132 годах.",
+    "section": "rule",
+    "topic": "Княжение Владимира Мономаха"
+  },
+  {
+    "question": "Что такое «резы» и как с ними связан Устав Мономаха 1113 года?",
+    "options": [
+      "Резы — основной долг; Устав отменил все долги жителей Руси.",
+      "Резы — проценты по долгу; Устав ограничил их и защитил закупов от произвола.",
+      "Резы — штрафы князю; Устав разрешил взыскивать их без ограничений."
+    ],
+    "correct": 1,
+    "hint": "Различай взятую в долг сумму и дополнительную плату за пользование ею. Закон должен был смягчить положение должников.",
+    "explanation": "Верно. Резами называли проценты по долгу. Устав ограничивал их и защищал должников. Например, закупу разрешалось искать заработок для уплаты долга. Все долги при этом не отменялись.",
+    "section": "rule",
+    "topic": "Устав о резах и закупах"
+  },
+  {
+    "question": "Кто княжил в Киеве в 1125–1132 годах и продолжал сохранять единство Руси?",
+    "options": [
+      "Ярослав Мудрый, создатель Правды Ярослава.",
+      "Владимир Мономах, автор Устава о резах и закупах.",
+      "Мстислав Великий, сын Владимира Мономаха."
+    ],
+    "correct": 2,
+    "hint": "Проследи последовательность правлений. После смерти Мономаха его политику продолжил наследник.",
+    "explanation": "Верно. Мстислав Великий княжил в 1125–1132 годах. Он продолжал политику отца, побеждал половцев и поддерживал единство Руси.",
+    "section": "rule",
+    "topic": "Мстислав Великий и единство Руси"
+  },
+  {
+    "question": "Какой поступок соответствует советам Мономаха в «Поучении»?",
+    "options": [
+      "Поручать все дела слугам и не проверять, как они выполнены.",
+      "Освоить новое дело, выполнить свою работу и помочь нуждающемуся.",
+      "Помогать только влиятельным людям, от которых можно получить выгоду."
+    ],
+    "correct": 1,
+    "hint": "Сопоставь поступки с отношением автора к знаниям, личному труду и другим людям.",
+    "explanation": "Верно. В «Поучении» Мономах ценит учёбу, трудолюбие и милосердие. Он советует заботиться о людях и лично следить за своими делами.",
+    "section": "rule",
+    "topic": "Качества правителя в «Поучении»"
+  }
+];
+let position = 0;
+let firstTry = 0;
+let attempted = false;
+let solved = false;
+let review = new Map();
+const letters = ["А","Б","В"];
+function showQuestion(moveFocus){
+const q = questions[position];
+attempted = false;
+solved = false;
+byId("quiz-progress").textContent = "Вопрос " + (position + 1) + " из " + questions.length;
+byId("quiz-progressbar").setAttribute("aria-valuenow",String(position));
+byId("quiz-fill").style.width = (position / questions.length * 100) + "%";
+byId("question").textContent = q.question;
+byId("feedback").textContent = "";
+byId("feedback").removeAttribute("data-result");
+byId("quiz-next").disabled = true;
+byId("quiz-next").textContent = position === questions.length - 1 ? "Посмотреть результат" : "Следующий вопрос";
+byId("options").replaceChildren();
+q.options.forEach((text,index) => {
+const button = document.createElement("button");
+button.type = "button";
+button.className = "option";
+button.dataset.index = String(index);
+const letter = document.createElement("span");
+letter.className = "option-letter";
+letter.setAttribute("aria-hidden","true");
+letter.textContent = letters[index];
+const label = document.createElement("span");
+label.textContent = text;
+button.append(letter,label);
+button.addEventListener("click",() => answer(index,button));
+byId("options").append(button);
+});
+if(moveFocus) byId("question").focus();
+}
+function answer(index,button){
+if(solved) return;
+const q = questions[position];
+if(index === q.correct){
+if(!attempted) firstTry += 1;
+solved = true;
+button.dataset.result = "right";
+byId("feedback").dataset.result = "right";
+byId("feedback").textContent = q.explanation;
+byId("options").querySelectorAll("button").forEach((option) => {option.disabled = true;});
+byId("quiz-next").disabled = false;
+byId("quiz-progressbar").setAttribute("aria-valuenow",String(position + 1));
+byId("quiz-fill").style.width = ((position + 1) / questions.length * 100) + "%";
+}else{
+attempted = true;
+review.set(q.topic,q.section);
+button.dataset.result = "wrong";
+byId("feedback").dataset.result = "wrong";
+byId("feedback").textContent = "Пока неверно. " + q.hint + " Попробуй ещё раз.";
+}
+}
+function showResult(){
+byId("quiz-play").hidden = true;
+byId("quiz-done").hidden = false;
+byId("result-score").textContent = firstTry + " из " + questions.length + " с первой попытки";
+byId("result-copy").textContent = firstTry === questions.length ? "Все семь заданий решены сразу. Теперь объясни своими словами, как военные победы, законы и власть князя помогали сохранять единство Руси." : "Все задания разобраны. Перед устным ответом повтори темы, в которых потребовалась подсказка.";
+byId("review-links").replaceChildren();
+for(const [topic,section] of review){
+const li = document.createElement("li");
+const link = document.createElement("a");
+link.href = "#" + section;
+link.textContent = topic;
+li.append(link);
+byId("review-links").append(li);
+}
+byId("done-title").focus();
+}
+byId("quiz-next").addEventListener("click",() => {
+if(!solved) return;
+if(position === questions.length - 1){showResult();return;}
+position += 1;
+showQuestion(true);
+});
+byId("quiz-restart").addEventListener("click",() => {
+position = 0;firstTry = 0;review = new Map();
+byId("quiz-play").hidden = false;
+byId("quiz-done").hidden = true;
+showQuestion(true);
+});
+function preparePrint(){
+const title = document.createElement("h2");title.textContent = "Самопроверка: § 12. Русь при Владимире Мономахе";
+const list = document.createElement("ol");
+questions.forEach((q) => {
+const li = document.createElement("li");
+const p = document.createElement("p");p.textContent = q.question;li.append(p);
+q.options.forEach((option,index) => {const row = document.createElement("p");row.textContent = letters[index] + ". " + option;li.append(row);});
+list.append(li);
+});
+byId("print-test").append(title,list);
+const keyTitle = document.createElement("h2");keyTitle.textContent = "Ответы и объяснения";
+const keyList = document.createElement("ol");
+questions.forEach((q) => {const li = document.createElement("li");li.textContent = letters[q.correct] + ". " + q.explanation;keyList.append(li);});
+byId("print-key").append(keyTitle,keyList);
+}
+let detailsBeforePrint = null;
+window.addEventListener("beforeprint",() => {
+if(detailsBeforePrint !== null) return;
+detailsBeforePrint = Array.from(document.querySelectorAll("details"),(item) => [item,item.open]);
+detailsBeforePrint.forEach(([item]) => {item.open = true;});
+});
+window.addEventListener("afterprint",() => {
+if(detailsBeforePrint === null) return;
+detailsBeforePrint.forEach(([item,wasOpen]) => {item.open = wasOpen;});
+detailsBeforePrint = null;
+});
+byId("print-button").addEventListener("click",() => window.print());
+preparePrint();
+showQuestion(false);
+})();
+</script>
+</body>
+</html>
