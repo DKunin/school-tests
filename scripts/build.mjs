@@ -18,6 +18,8 @@ const escapeHtml = (value) => String(value)
   .replaceAll(">", "&gt;")
   .replaceAll('"', "&quot;");
 
+const addedDateFormat = new Intl.DateTimeFormat("ru", { dateStyle: "long", timeZone: "UTC" });
+
 const mark = `
   <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
     <rect width="32" height="32" rx="9" fill="currentColor" opacity=".22"/>
@@ -70,6 +72,7 @@ function lessonRow(lesson, includePreview = false) {
     <div class="lesson-copy">
       <h3><a href="${url}">${escapeHtml(lesson.title)}</a></h3>
       <p class="lesson-meta">${escapeHtml(lesson.grade)} · ${escapeHtml(lesson.duration)}</p>
+      <p class="lesson-meta">Добавлено <time datetime="${lesson.addedOn}">${addedDateFormat.format(new Date(lesson.addedOn))}</time></p>
       <p>${escapeHtml(lesson.description)}</p>
     </div>
     ${includePreview ? `<div class="preview-frame">${trianglePreview()}</div>` : ""}

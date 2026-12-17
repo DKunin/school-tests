@@ -1,10 +1,14 @@
+import { execFile } from "node:child_process";
 import { access, readdir, readFile } from "node:fs/promises";
 import { constants } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { promisify } from "node:util";
 import path from "node:path";
 
 export const rootDirectory = fileURLToPath(new URL("../", import.meta.url));
 export const contentDirectory = path.join(rootDirectory, "content");
+
+const execFileAsync = promisify(execFile);
 
 const requiredLessonFields = [
   "slug",
@@ -27,6 +31,23 @@ function assertSlug(value, field, context) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value)) {
     throw new Error(`${context}: поле ${field} должно быть URL-safe slug`);
   }
+}
+
+async function readGitAddedOn(metaPath) {
+  const options = { cwd: rootDirectory };
+  const { stdout: shallow } = await execFileAsync("git", ["rev-parse", "--is-shallow-repository"], options);
+  if (shallow.trim() === "true") {
+    throw new Error(`${metaPath}: для определения addedOn нужна полная история Git`);
+  }
+  const { stdout } = await execFileAsync("git", [
+    "log", "--reverse", "--diff-filter=A", "--format=%cs", "--", metaPath
+  ], options);
+  const [firstAddedOn] = stdout.trim().split("\n", 1);
+  // The publisher validates new lessons in a worktree before committing them.
+  return firstAddedOn || new Intl.DateTimeFormat("sv-SE", {
+    dateStyle: "short",
+    timeZone: "Europe/Moscow",
+  }).format(new Date());
 }
 
 export async function loadCatalog() {
@@ -70,13 +91,23 @@ export async function loadCatalog() {
       assertText(lesson.title, "title", context);
       assertText(lesson.grade, "grade", context);
       assertText(lesson.duration, "duration", context);
+      const addedOn = Object.hasOwn(lesson, "addedOn")
+        ? lesson.addedOn
+        : await readGitAddedOn(path.relative(rootDirectory, metaPath));
+      assertText(addedOn, "addedOn", context);
+      const parsedDate = new Date(addedOn);
+      if (!/^(?!0000)\d{4}-\d{2}-\d{2}$/.test(addedOn)
+        || !Number.isFinite(parsedDate.getTime())
+        || parsedDate.toISOString().slice(0, 10) !== addedOn) {
+        throw new Error(`${context}: addedOn должен быть календарной датой в формате ГГГГ-ММ-ДД`);
+      }
       assertText(lesson.description, "description", context);
       if (!Number.isFinite(lesson.order)) throw new Error(`${context}: order должен быть числом`);
       if (lesson.slug !== entry.name) throw new Error(`${context}: slug не совпадает с папкой`);
       if (lesson.subject !== subject.slug) throw new Error(`${context}: указан другой предмет`);
       await access(lessonPath, constants.R_OK);
 
-      subject.lessons.push({ ...lesson, sourceDirectory: lessonDirectory });
+      subject.lessons.push({ ...lesson, addedOn, sourceDirectory: lessonDirectory });
     }
 
     subject.lessons.sort((left, right) => left.order - right.order || left.title.localeCompare(right.title, "ru"));

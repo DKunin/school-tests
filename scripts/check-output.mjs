@@ -22,8 +22,19 @@ for (const relativePath of expectedFiles) {
 const home = await readFile(path.join(outputDirectory, "index.html"), "utf8");
 for (const subject of subjects) {
   if (!home.includes(subject.title)) throw new Error(`На главной нет предмета ${subject.title}`);
-  for (const lesson of subject.lessons) {
-    if (!home.includes(`${sitePrefix}/${lesson.subject}/${lesson.slug}/`)) throw new Error(`На главной нет ссылки на ${lesson.title}`);
+  const subjectPage = path.join("subjects", subject.slug, "index.html");
+  checkLessonRows(await readFile(path.join(outputDirectory, subjectPage), "utf8"), subject.lessons, subjectPage);
+}
+checkLessonRows(home, subjects.flatMap(({ lessons }) => lessons), "index.html");
+
+function checkLessonRows(html, lessons, page) {
+  const rows = [...html.matchAll(/<article class="lesson-row">([\s\S]*?)<\/article>/g)].map(([, row]) => row);
+  for (const lesson of lessons) {
+    const href = `href="${sitePrefix}/${lesson.subject}/${lesson.slug}/"`;
+    const row = rows.find((row) => row.includes(href));
+    if (!row) throw new Error(`${page}: нет карточки урока ${lesson.title}`);
+    const date = new RegExp(`<time datetime="${lesson.addedOn}">\\S[^<]*</time>`);
+    if (!date.test(row)) throw new Error(`${page}: нет даты добавления урока ${lesson.title}`);
   }
 }
 

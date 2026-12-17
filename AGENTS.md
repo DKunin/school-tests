@@ -10,7 +10,7 @@ Treat `content/math/trigonometriya/index.html` as the canonical lesson. New less
 
 Create each lesson in `content/<subject-slug>/<lesson-slug>/` with exactly:
 
-- `meta.json` containing `slug`, `subject`, `title`, `grade`, `duration`, `description`, and numeric `order`;
+- `meta.json` containing `slug`, `subject`, `title`, `grade`, `duration`, `description`, and numeric `order`. Set `addedOn` to the date the lesson was first added to the catalogue, in `YYYY-MM-DD` format. The catalogue uses Git history for packages published without this field;
 - a standalone `index.html` that works without a build-time framework or network access.
 
 Use only subjects declared in `content/subjects.json`. Keep slugs lowercase, URL-safe, and identical to their directory names. Link back to the catalogue with `../../` so the page works both at the custom domain root and on GitHub Pages.
