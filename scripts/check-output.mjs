@@ -21,8 +21,11 @@ for (const relativePath of expectedFiles) {
 }
 
 const home = await readFile(path.join(outputDirectory, "index.html"), "utf8");
-if (!home.includes(`<script defer src="${sitePrefix}/assets/catalog.js"></script>`)) {
+if (!home.includes(`<script defer src="${sitePrefix}/assets/catalog.js?v=today-filter"></script>`)) {
   throw new Error("На главной не подключён скрипт каталога");
+}
+if (!/<label class="filter-toggle">\s*<input id="today-only" type="checkbox" role="switch">\s*<span>Уроки за сегодня<\/span>/.test(home)) {
+  throw new Error("На главной нет доступного переключателя уроков за сегодня");
 }
 const selector = home.match(/<select id="subject-select">([\s\S]*?)<\/select>/)?.[1] ?? "";
 const filterValues = [...selector.matchAll(/<option value="([^"]*)">/g)].map(([, value]) => value);

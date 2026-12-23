@@ -130,12 +130,42 @@ h1, h2, h3, p { margin: 0; }
 .filter-field input::placeholder { color: var(--muted); opacity: 1; }
 .filter-field select { padding-right: 40px; cursor: pointer; }
 .filter-field :is(input, select):hover { border-color: var(--green); }
+.filter-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 16px;
+  margin: 8px 0 -7px;
+}
+.filter-toggle {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 9px;
+  font-size: .94rem;
+  cursor: pointer;
+}
+.filter-toggle input {
+  appearance: none;
+  inline-size: 40px;
+  block-size: 24px;
+  flex: none;
+  margin: 0;
+  border: 1px solid var(--muted);
+  border-radius: 999px;
+  background: radial-gradient(circle at 11px center, var(--muted) 6px, transparent 6.5px) var(--white);
+  cursor: inherit;
+}
+.filter-toggle input:checked {
+  border-color: var(--green);
+  background: radial-gradient(circle at 27px center, var(--white) 6px, transparent 6.5px) var(--green);
+}
 .filter-summary {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  margin: 8px 0 -7px;
+  gap: 14px;
   color: var(--muted);
   font-size: .94rem;
 }
@@ -303,6 +333,7 @@ h1, h2, h3, p { margin: 0; }
   .catalog-hero { padding-bottom: 18px; }
   .catalog-hero h1 { font-size: 2.125rem; }
   .filter-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .filter-summary { flex-basis: 100%; }
   .catalog-controls { margin-bottom: 20px; }
   .subject-list { gap: 16px; padding-bottom: 48px; }
   .subject-band { padding: 20px; }
@@ -313,6 +344,10 @@ h1, h2, h3, p { margin: 0; }
   .preview-frame { min-height: 150px; }
   .lesson-action { width: 100%; justify-self: stretch; }
   .subject-band--page { margin-bottom: 52px; }
+}
+
+@media (forced-colors: active) {
+  .filter-toggle input { appearance: auto; inline-size: 24px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -37,8 +37,8 @@ function documentTemplate({ title, description, content, isCatalog = false }) {
   <meta name="description" content="${escapeHtml(description)}">
   <title>${escapeHtml(title)}</title>
   <link rel="icon" href="${sitePath("assets/favicon.svg")}" type="image/svg+xml">
-  <link rel="stylesheet" href="${sitePath("assets/site.css")}${isCatalog ? "?v=catalog-filters" : ""}">${isCatalog ? `
-  <script defer src="${sitePath("assets/catalog.js")}"></script>` : ""}
+  <link rel="stylesheet" href="${sitePath("assets/site.css")}${isCatalog ? "?v=today-filter" : ""}">${isCatalog ? `
+  <script defer src="${sitePath("assets/catalog.js")}?v=today-filter"></script>` : ""}
 </head>
 <body>
   <a class="skip-link" href="#content">К содержанию</a>
@@ -106,15 +106,21 @@ function catalogControls(subjects) {
             </div>
           </div>
         </div>
-        <div class="filter-summary" hidden>
-          <p id="result-count"></p>
-          <button class="filter-reset" type="button">Сбросить</button>
+        <div class="filter-options">
+          <label class="filter-toggle">
+            <input id="today-only" type="checkbox" role="switch">
+            <span>Уроки за сегодня</span>
+          </label>
+          <div class="filter-summary" hidden>
+            <p id="result-count"></p>
+            <button class="filter-reset" type="button">Сбросить</button>
+          </div>
         </div>
         <p class="visually-hidden" id="filter-status" role="status"></p>
       </section>
       <div class="catalog-empty" hidden>
         <h2>Темы не найдены</h2>
-        <p>Попробуй изменить запрос или выбрать другой предмет.</p>
+        <p></p>
       </div>`;
 }
 
