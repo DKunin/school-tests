@@ -26,7 +26,7 @@ const mark = `
     <path d="M8 23 23 8v15H8Z" fill="currentColor"/>
   </svg>`;
 
-function documentTemplate({ title, description, content }) {
+function documentTemplate({ title, description, content, isCatalog = false }) {
   return `<!doctype html>
 <html lang="ru">
 <head>
@@ -37,14 +37,15 @@ function documentTemplate({ title, description, content }) {
   <meta name="description" content="${escapeHtml(description)}">
   <title>${escapeHtml(title)}</title>
   <link rel="icon" href="${sitePath("assets/favicon.svg")}" type="image/svg+xml">
-  <link rel="stylesheet" href="${sitePath("assets/site.css")}">
+  <link rel="stylesheet" href="${sitePath("assets/site.css")}${isCatalog ? "?v=catalog-filters" : ""}">${isCatalog ? `
+  <script defer src="${sitePath("assets/catalog.js")}"></script>` : ""}
 </head>
 <body>
   <a class="skip-link" href="#content">К содержанию</a>
   <header class="site-header">
     <div class="site-wrap header-inner">
-      <a class="brand" href="${sitePath()}">${mark}<span>Школьные темы</span></a>
-      <a class="header-link" href="${sitePath()}#subjects">Все предметы</a>
+      <a class="brand" href="${sitePath()}">${mark}<span>Школьные темы</span></a>${isCatalog ? "" : `
+      <a class="header-link" href="${sitePath()}#subjects">Все предметы</a>`}
     </div>
   </header>
   ${content}
@@ -73,11 +74,48 @@ function lessonRow(lesson, includePreview = false) {
       <h3><a href="${url}">${escapeHtml(lesson.title)}</a></h3>
       <p class="lesson-meta">${escapeHtml(lesson.grade)} · ${escapeHtml(lesson.duration)}</p>
       <p class="lesson-meta">Добавлено <time datetime="${lesson.addedOn}">${addedDateFormat.format(new Date(lesson.addedOn))}</time></p>
-      <p>${escapeHtml(lesson.description)}</p>
+      <p class="lesson-description">${escapeHtml(lesson.description)}</p>
     </div>
     ${includePreview ? `<div class="preview-frame">${trianglePreview()}</div>` : ""}
     <a class="lesson-action" href="${url}">Начать урок <span aria-hidden="true">→</span></a>
   </article>`;
+}
+
+function catalogControls(subjects) {
+  const options = subjects.map(({ slug, title }) =>
+    `<option value="${slug}">${escapeHtml(title)}</option>`
+  ).join("\n              ");
+
+  return `<section class="catalog-controls" aria-label="Поиск и фильтрация" hidden>
+        <div class="filter-grid">
+          <div class="filter-field">
+            <label for="topic-search">Поиск по темам</label>
+            <div class="search-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.4 15.4 4.1 4.1"/></svg>
+              <input id="topic-search" type="search" placeholder="Например, тригонометрия" autocomplete="off">
+            </div>
+          </div>
+          <div class="filter-field">
+            <label for="subject-select">Предмет</label>
+            <div class="select-wrap">
+              <select id="subject-select">
+                <option value="">Все предметы</option>
+                ${options}
+              </select>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="filter-summary" hidden>
+          <p id="result-count"></p>
+          <button class="filter-reset" type="button">Сбросить</button>
+        </div>
+        <p class="visually-hidden" id="filter-status" role="status"></p>
+      </section>
+      <div class="catalog-empty" hidden>
+        <h2>Темы не найдены</h2>
+        <p>Попробуй изменить запрос или выбрать другой предмет.</p>
+      </div>`;
 }
 
 function homePage(subjects) {
@@ -85,7 +123,7 @@ function homePage(subjects) {
     const lessons = subject.lessons.length
       ? subject.lessons.map((lesson, index) => lessonRow(lesson, subject.slug === "math" && index === 0)).join("\n")
       : '<p class="empty-state">Уроки скоро появятся</p>';
-    return `<section class="subject-band" aria-labelledby="subject-${subject.slug}">
+    return `<section class="subject-band" data-subject="${subject.slug}" aria-labelledby="subject-${subject.slug}">
       <h2 id="subject-${subject.slug}"><a href="${sitePath(`subjects/${subject.slug}/`)}">${escapeHtml(subject.title)}</a></h2>
       ${lessons}
     </section>`;
@@ -94,11 +132,13 @@ function homePage(subjects) {
   return documentTemplate({
     title: "Школьные темы",
     description: "Короткие наглядные уроки с примерами и самопроверкой.",
+    isCatalog: true,
     content: `<main class="site-wrap" id="content">
       <section class="catalog-hero">
         <h1>Выбери тему</h1>
         <p>Короткие наглядные уроки с примерами и самопроверкой.</p>
       </section>
+      ${catalogControls(subjects)}
       <div class="subject-list" id="subjects">${subjectSections}</div>
     </main>`
   });

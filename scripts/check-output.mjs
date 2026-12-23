@@ -9,6 +9,7 @@ const sitePrefix = configuredBasePath ? `/${configuredBasePath}` : "";
 const subjects = await loadCatalog();
 const expectedFiles = [
   "index.html",
+  "assets/catalog.js",
   "assets/favicon.svg",
   "assets/site.css",
   ...subjects.map((subject) => `subjects/${subject.slug}/index.html`),
@@ -20,8 +21,20 @@ for (const relativePath of expectedFiles) {
 }
 
 const home = await readFile(path.join(outputDirectory, "index.html"), "utf8");
+if (!home.includes(`<script defer src="${sitePrefix}/assets/catalog.js"></script>`)) {
+  throw new Error("На главной не подключён скрипт каталога");
+}
+const selector = home.match(/<select id="subject-select">([\s\S]*?)<\/select>/)?.[1] ?? "";
+const filterValues = [...selector.matchAll(/<option value="([^"]*)">/g)].map(([, value]) => value);
+if (filterValues.join(",") !== ["", ...subjects.map(({ slug }) => slug)].join(",")) {
+  throw new Error("Список фильтра не совпадает с предметами каталога");
+}
+const subjectList = home.slice(home.indexOf('<div class="subject-list" id="subjects">'));
 for (const subject of subjects) {
-  if (!home.includes(subject.title)) throw new Error(`На главной нет предмета ${subject.title}`);
+  if (!subjectList.includes(subject.title) ||
+      !subjectList.includes(`data-subject="${subject.slug}" aria-labelledby="subject-${subject.slug}"`)) {
+    throw new Error(`На главной нет раздела предмета ${subject.title}`);
+  }
   const subjectPage = path.join("subjects", subject.slug, "index.html");
   checkLessonRows(await readFile(path.join(outputDirectory, subjectPage), "utf8"), subject.lessons, subjectPage);
 }
