@@ -31,9 +31,9 @@ jobs:
         env:
           SITE_BASE_PATH: /school-tests
       - name: Настроить GitHub Pages
-        uses: actions/configure-pages@v6
+        uses: actions/configure-pages@v5
       - name: Загрузить статический сайт
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@v4
         with:
           path: dist
 
