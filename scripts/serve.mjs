@@ -2,9 +2,20 @@ import { readFile, stat } from "node:fs/promises";
 import { createServer } from "node:http";
 import path from "node:path";
 import { rootDirectory } from "./catalog.mjs";
+import { openStats, serveStats } from "./stats.mjs";
 
 const publicDirectory = path.resolve(rootDirectory, process.env.SITE_DIR || "dist");
 const port = Number(process.env.PORT || 4173);
+const origin = process.env.STATS_ORIGIN || `http://127.0.0.1:${port}`;
+const stats = openStats(process.env.STATS_DB || path.join(rootDirectory, ".stats", "visits.sqlite"));
+stats.prune();
+setInterval(() => {
+  try {
+    stats.prune();
+  } catch (error) {
+    console.error("Не удалось очистить статистику", error);
+  }
+}, 60 * 60 * 1000).unref();
 const mimeTypes = new Map([
   [".css", "text/css; charset=utf-8"],
   [".html", "text/html; charset=utf-8"],
@@ -30,6 +41,11 @@ async function resolveFile(url) {
 
 const server = createServer(async (request, response) => {
   try {
+    const url = new URL(request.url || "/", origin);
+    if (url.pathname === "/api/stats") {
+      await serveStats(request, response, url, { origin, stats, resolveFile });
+      return;
+    }
     const file = await resolveFile(request.url || "/");
     if (!file) {
       response.writeHead(404, { "content-type": "text/plain; charset=utf-8" });
@@ -49,6 +65,7 @@ const server = createServer(async (request, response) => {
     response.end("Ошибка сервера");
   }
 });
+server.requestTimeout = 30_000;
 
 server.listen(port, "127.0.0.1", () => {
   console.log(`Сайт: http://127.0.0.1:${port}`);

@@ -9,6 +9,6 @@
     "serve": "node scripts/serve.mjs"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=22.13"
   }
 }

@@ -1,4 +1,5 @@
 dist/
+.stats/
 current
 current.next
 releases/

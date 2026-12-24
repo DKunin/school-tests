@@ -1,9 +1,11 @@
-import { cp, mkdir, writeFile } from "node:fs/promises";
+import { cp, mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { loadCatalog, rootDirectory } from "./catalog.mjs";
+import { statsContent } from "./stats-page.mjs";
 
 const outputDirectory = path.join(rootDirectory, "dist");
 const configuredBasePath = (process.env.SITE_BASE_PATH || "").trim().replace(/^\/+|\/+$/g, "");
+const analyticsEnabled = !configuredBasePath;
 const sitePath = (relativePath = "") => {
   const parts = [configuredBasePath, relativePath.replace(/^\/+|\/+$/g, "")].filter(Boolean);
   const value = `/${parts.join("/")}`;
@@ -26,7 +28,9 @@ const mark = `
     <path d="M8 23 23 8v15H8Z" fill="currentColor"/>
   </svg>`;
 
-function documentTemplate({ title, description, content, isCatalog = false }) {
+const tracker = '<script defer src="/assets/visit.js"></script>';
+
+function documentTemplate({ title, description, content, isCatalog = false, isStats = false }) {
   return `<!doctype html>
 <html lang="ru">
 <head>
@@ -35,16 +39,21 @@ function documentTemplate({ title, description, content, isCatalog = false }) {
   <meta name="color-scheme" content="light">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="description" content="${escapeHtml(description)}">
+  ${isStats ? '<meta name="robots" content="noindex">' : ""}
   <title>${escapeHtml(title)}</title>
   <link rel="icon" href="${sitePath("assets/favicon.svg")}" type="image/svg+xml">
   <link rel="stylesheet" href="${sitePath("assets/site.css")}${isCatalog ? "?v=today-filter" : ""}">${isCatalog ? `
   <script defer src="${sitePath("assets/catalog.js")}?v=today-filter"></script>` : ""}
+  ${isStats ? `<link rel="stylesheet" href="${sitePath("assets/stats.css")}">` : ""}
+  ${isStats && analyticsEnabled ? '<script defer src="/assets/stats.js"></script>' : ""}
+  ${!isStats && analyticsEnabled ? tracker : ""}
 </head>
 <body>
   <a class="skip-link" href="#content">К содержанию</a>
   <header class="site-header">
     <div class="site-wrap header-inner">
-      <a class="brand" href="${sitePath()}">${mark}<span>Школьные темы</span></a>${isCatalog ? "" : `
+      <a class="brand" href="${sitePath()}">${mark}<span>Школьные темы</span></a>${isCatalog ? `
+      <a class="header-link" href="${sitePath("stats/")}">Статистика</a>` : `
       <a class="header-link" href="${sitePath()}#subjects">Все предметы</a>`}
     </div>
   </header>
@@ -171,6 +180,13 @@ async function build() {
   await mkdir(outputDirectory, { recursive: true });
   await cp(path.join(rootDirectory, "assets"), path.join(outputDirectory, "assets"), { recursive: true, force: true });
   await writeFile(path.join(outputDirectory, "index.html"), homePage(subjects), "utf8");
+  await mkdir(path.join(outputDirectory, "stats"), { recursive: true });
+  await writeFile(path.join(outputDirectory, "stats", "index.html"), documentTemplate({
+    title: "Статистика — Школьные темы",
+    description: "Посещения школьных тем",
+    isStats: true,
+    content: statsContent({ sitePath, subjects, enabled: analyticsEnabled, escapeHtml })
+  }), "utf8");
 
   for (const subject of subjects) {
     const subjectOutput = path.join(outputDirectory, "subjects", subject.slug);
@@ -180,7 +196,17 @@ async function build() {
     for (const lesson of subject.lessons) {
       const lessonOutput = path.join(outputDirectory, lesson.subject, lesson.slug);
       await mkdir(lessonOutput, { recursive: true });
-      await cp(path.join(lesson.sourceDirectory, "index.html"), path.join(lessonOutput, "index.html"), { force: true });
+      const source = path.join(lesson.sourceDirectory, "index.html");
+      const destination = path.join(lessonOutput, "index.html");
+      if (analyticsEnabled) {
+        const html = await readFile(source, "utf8");
+        const instrumented = html
+          .replace("script-src 'unsafe-inline'", "script-src 'unsafe-inline' 'self'; connect-src 'self'")
+          .replace(/<\/head>/i, `${tracker}\n</head>`);
+        await writeFile(destination, instrumented, "utf8");
+      } else {
+        await cp(source, destination, { force: true });
+      }
     }
   }
 

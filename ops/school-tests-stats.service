@@ -1,0 +1,22 @@
+[Unit]
+Description=School Tests statistics API
+
+[Service]
+Type=simple
+WorkingDirectory=/var/apps/school-tests
+ExecStart=/home/dekunin/.nvm/versions/node/v24.10.0/bin/node scripts/serve.mjs
+Environment=PORT=4178
+Environment=SITE_DIR=current
+Environment=STATS_ORIGIN=https://school.kunini.ru
+Environment=STATS_DB=%S/school-tests-stats/visits.sqlite
+StateDirectory=school-tests-stats
+StateDirectoryMode=0700
+UMask=0077
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=true
+
+[Install]
+WantedBy=default.target

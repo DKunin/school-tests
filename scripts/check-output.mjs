@@ -9,9 +9,13 @@ const sitePrefix = configuredBasePath ? `/${configuredBasePath}` : "";
 const subjects = await loadCatalog();
 const expectedFiles = [
   "index.html",
+  "stats/index.html",
   "assets/catalog.js",
   "assets/favicon.svg",
   "assets/site.css",
+  "assets/stats.css",
+  "assets/stats.js",
+  "assets/visit.js",
   ...subjects.map((subject) => `subjects/${subject.slug}/index.html`),
   ...subjects.flatMap((subject) => subject.lessons.map((lesson) => `${subject.slug}/${lesson.slug}/index.html`))
 ];
@@ -21,6 +25,14 @@ for (const relativePath of expectedFiles) {
 }
 
 const home = await readFile(path.join(outputDirectory, "index.html"), "utf8");
+const stats = await readFile(path.join(outputDirectory, "stats", "index.html"), "utf8");
+const tracker = '<script defer src="/assets/visit.js"></script>';
+const analyticsEnabled = !sitePrefix;
+if (!home.includes(`href="${sitePrefix}/stats/"`) ||
+    stats.includes(tracker) ||
+    stats.includes('<script defer src="/assets/stats.js"></script>') !== analyticsEnabled) {
+  throw new Error("Сборка страницы статистики не соответствует режиму публикации");
+}
 if (!home.includes(`<script defer src="${sitePrefix}/assets/catalog.js?v=today-filter"></script>`)) {
   throw new Error("На главной не подключён скрипт каталога");
 }
@@ -39,9 +51,26 @@ for (const subject of subjects) {
     throw new Error(`На главной нет раздела предмета ${subject.title}`);
   }
   const subjectPage = path.join("subjects", subject.slug, "index.html");
-  checkLessonRows(await readFile(path.join(outputDirectory, subjectPage), "utf8"), subject.lessons, subjectPage);
+  const html = await readFile(path.join(outputDirectory, subjectPage), "utf8");
+  checkLessonRows(html, subject.lessons, subjectPage);
+  checkTracker(html, subjectPage);
+  for (const lesson of subject.lessons) {
+    const lessonPage = path.join(subject.slug, lesson.slug, "index.html");
+    const lessonHtml = await readFile(path.join(outputDirectory, lessonPage), "utf8");
+    checkTracker(lessonHtml, lessonPage);
+    if (lessonHtml.includes("connect-src 'self'") !== analyticsEnabled) {
+      throw new Error(`${lessonPage}: сетевой доступ не соответствует режиму публикации`);
+    }
+  }
 }
 checkLessonRows(home, subjects.flatMap(({ lessons }) => lessons), "index.html");
+checkTracker(home, "index.html");
+
+function checkTracker(html, page) {
+  if (html.includes(tracker) !== analyticsEnabled) {
+    throw new Error(`${page}: скрипт статистики не соответствует режиму публикации`);
+  }
+}
 
 function checkLessonRows(html, lessons, page) {
   const rows = [...html.matchAll(/<article class="lesson-row">([\s\S]*?)<\/article>/g)].map(([, row]) => row);
